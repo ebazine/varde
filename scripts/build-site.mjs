@@ -32,7 +32,10 @@ if (process.argv.includes('--no-exe')) {
   size = buf.length;
   sha256 = crypto.createHash('sha256').update(buf).digest('hex');
 }
-const downloadUrl = `${REPO_URL}/releases/download/v${version}/Varde-Setup-${version}.exe`;
+// Where people download the installer from (website buttons, manual, release notes): the shared Drive file.
+const downloadUrl = 'https://drive.google.com/file/d/1cPW7x3rDihkU3W4uO6xaiUJ6Ll368iL2/view?usp=drive_link';
+// What the in-app updater downloads: it needs the raw .exe on GitHub (a Drive link is a web page, and Drive is not an allowed host).
+const feedInstallerUrl = `${REPO_URL}/releases/download/v${version}/Varde-Setup-${version}.exe`;
 const human = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 
 // brand artwork, shared with the app
@@ -94,7 +97,7 @@ const releasesPage = `<!doctype html>
 const feed = {
   app: 'Varde', version, released: current.released, schema: current.schema, notes: current.summary || [],
   notesUrl: `${SITE_URL}releases.html#v${version}`,
-  windows: { url: downloadUrl, size, sha256 },
+  windows: { url: feedInstallerUrl, size, sha256 },
 };
 
 fs.mkdirSync(OUT, { recursive: true });
