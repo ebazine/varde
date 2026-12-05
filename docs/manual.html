@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Varde manual – version 1.5.0</title>
-<meta name="description" content="How to install and use Varde: the shared database, roles, sanctions lists, importing parties, links between people and companies, screening, deciding matches, reports, data protection and updates.">
+<meta name="description" content="How to install and use Varde, with a guide for each user group – screeners, reviewers, managers, administrators, the data protection officer, auditors, donors and IT – and a reference to every page.">
+<meta name="author" content="Elies Bazine">
 <link rel="icon" href="assets/cairn.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/varde.css">
 </head>
@@ -23,8 +24,23 @@
 
   <div class="doc">
     <nav class="toc" aria-label="Chapters">
+      <p class="part">Start here</p>
       <ol>
         <li><a href="#introduction">What Varde is</a></li>
+        <li><a href="#who">Who does what</a></li>
+      </ol>
+      <p class="part">Guides by role</p>
+      <ol>
+        <li><a href="#guide-screener">For screeners</a></li>
+        <li><a href="#guide-reviewer">For reviewers</a></li>
+        <li><a href="#guide-manager">For managers</a></li>
+        <li><a href="#guide-admin">For administrators</a></li>
+        <li><a href="#guide-dpo">For the data protection officer</a></li>
+        <li><a href="#guide-oversight">For auditors, donors and viewers</a></li>
+        <li><a href="#guide-it">For IT support</a></li>
+      </ol>
+      <p class="part">Reference</p>
+      <ol>
         <li><a href="#install">Installing</a></li>
         <li><a href="#first-start">The shared database</a></li>
         <li><a href="#team">People, roles and the team</a></li>
@@ -44,6 +60,7 @@
         <li><a href="#training">Training workspace</a></li>
         <li><a href="#updates">Updating Varde</a></li>
         <li><a href="#troubleshooting">Troubleshooting</a></li>
+        <li><a href="#glossary">Glossary</a></li>
       </ol>
       <a class="dl" href="Varde-manual-1.5.0.pdf">Download this manual as PDF</a>
     </nav>
@@ -51,8 +68,10 @@
     <main class="doc-body" id="main">
       <header>
         <h1>Varde manual</h1>
-        <p>Version 1.5.0. How to set Varde up for a team, keep the lists current, bring in the people and organisations you work with, and decide possible matches in a way your donors and auditors can follow.</p>
+        <p>Version 1.5.0. How to set Varde up for a team, keep the lists current, bring in the people and organisations you work with, and decide possible matches in a way your donors and auditors can follow. Start with <a href="#who">Who does what</a> to find the guide for your part of the work.</p>
       </header>
+
+      <!-- ============================== START HERE ============================== -->
 
       <section class="chapter" id="introduction">
         <h2>What Varde is</h2>
@@ -70,8 +89,270 @@
         <div class="note"><p>Varde supports your due diligence; it does not replace legal advice. A confirmed match should be handled according to your organisation's procedures and your donor's requirements.</p></div>
       </section>
 
+      <section class="chapter" id="who">
+        <h2>Who does what</h2>
+        <p>Several people take part in screening, each with a different job. The guides that follow give each group what it needs to start and a routine to follow; the reference chapters after them explain every page in detail. Find your part:</p>
+        <div class="groups">
+          <a href="#guide-screener"><b>Screeners</b><span>Programme, finance, procurement and HR officers who add parties, run screening and make the first decision on possible matches.</span></a>
+          <a href="#guide-reviewer"><b>Reviewers</b><span>The second officer who approves or rejects each decision – often a finance or compliance lead.</span></a>
+          <a href="#guide-manager"><b>Managers</b><span>Heads of finance, operations or programmes who give out work, answer escalations and sign off confirmed matches.</span></a>
+          <a href="#guide-admin"><b>Administrators</b><span>Whoever sets Varde up for the organisation and looks after its settings, lists and backups.</span></a>
+          <a href="#guide-dpo"><b>Data protection officer</b><span>Keeps retention, erasure and the requests of the people screened in order.</span></a>
+          <a href="#guide-oversight"><b>Auditors, donors and viewers</b><span>Internal and external auditors, donors and board members who check the work or rely on its reports.</span></a>
+          <a href="#guide-it"><b>IT support</b><span>Installs Varde, provides the network folder and keeps the connections to the list publishers open.</span></a>
+          <a href="#training"><b>New colleagues and trainers</b><span>Practise every step on fictional cases in the training workspace before touching real data.</span></a>
+        </div>
+
+        <h3>Roles in small and large organisations</h3>
+        <p>Varde's roles describe tasks, not job titles. One person can hold several roles, and in a small organisation most people do. Two rules shape how you share them out:</p>
+        <ul>
+          <li><b>Four eyes.</b> Nobody approves a decision they proposed, and a manager who signs off a confirmed match must have taken no part in it. Every decision needs at least two people.</li>
+          <li><b>Nobody grants a role to themselves.</b> Roles are given by an administrator or, for casework and oversight roles, by a manager.</li>
+        </ul>
+        <table>
+          <thead><tr><th>Organisation</th><th>A setup that works</th></tr></thead>
+          <tbody>
+            <tr><td>One person does the screening</td><td>That person is the administrator and does the screening. Ask a second person – the director, the board treasurer, a colleague in another unit – to take the reviewer role; they only need Varde for a few minutes when decisions are waiting. If there is truly nobody, an administrator can switch the four-eyes principle off (see <a href="#review">Deciding possible matches</a>). The change is recorded, and decisions are then closed by one person – be ready to explain that to your donors.</td></tr>
+            <tr><td>Two or three people</td><td>One administrator who also screens; one colleague who is both screener and reviewer, so that each can approve the other's decisions. Make a second person administrator to cover leave.</td></tr>
+            <tr><td>A team, or several offices</td><td>Two administrators; a manager per team who allocates work and signs off confirmed matches (switch sign-off on); several screeners; at least two reviewers; a data protection officer; the auditor role for internal audit; the viewer role for anyone who only needs to see that screening is running.</td></tr>
+          </tbody>
+        </table>
+        <div class="note"><p><b>One Windows account per person.</b> Varde knows people by their Windows sign-in and has no passwords of its own. A shared account would make two people look like one, and four eyes would mean nothing.</p></div>
+        <p>The full list of what each role can do is in <a href="#team">People, roles and the team</a>.</p>
+      </section>
+
+      <!-- ============================== GUIDES BY ROLE ============================== -->
+
+      <p class="part-head">Guides by role</p>
+
+      <section class="chapter" id="guide-screener">
+        <h2>For screeners</h2>
+        <p class="lede-s">You keep the records complete and make the first decision on every possible match. Your role in Varde: <b>Screener</b>.</p>
+        <h3>Your first day</h3>
+        <ol class="steps">
+          <li>Install Varde (or ask IT to) and start it. Choose <b>Connect to an existing database</b> and pick the <code>varde.db</code> file your administrator tells you about.</li>
+          <li>Varde says you have no access yet. Enter your name and e-mail and choose <b>Request access</b>. Once a manager or administrator has given you a role, choose <b>Check again</b> or start Varde again.</li>
+          <li>Spend an hour in the training workspace. Its exercises take you through screening, deciding, name checks and certificates with fictional parties – see <a href="#training">Training workspace</a>.</li>
+        </ol>
+        <h3>Your routine</h3>
+        <table>
+          <thead><tr><th>When</th><th>What to do</th></tr></thead>
+          <tbody>
+            <tr><td>Each time you open Varde</td><td>The Overview tells you how many alerts are assigned to you and how many are overdue. Open the <b>Review queue</b> and choose <b>My cases</b>.</td></tr>
+            <tr><td>Before a contract, a first payment or a hire</td><td><b>Check a name</b>, with date of birth, country and ID number if you have them. Save the PDF record and add the party to your records.</td></tr>
+            <tr><td>When suppliers, staff, consultants or partners join</td><td>Add or import them into the right population with every identifier you have. Record the company each person works through, and who owns and runs each company.</td></tr>
+            <tr><td>When a relationship ends</td><td>Set the end date on the party. It is no longer screened, and it is erased when the population's retention period has passed.</td></tr>
+            <tr><td>After each scheduled screening</td><td>Check under <b>Screening runs</b> that it ran, and work through the alerts it raised.</td></tr>
+          </tbody>
+        </table>
+        <h3>Deciding a case</h3>
+        <ol class="steps">
+          <li>Open a case in the review queue and choose <b>Take this case</b>, so colleagues can see it is yours. <b>Yours – release</b> gives it back.</li>
+          <li>Compare the party with the list entry: names and other names, date of birth, nationality, identifiers, addresses. <b>Why this was flagged</b> shows what raised the score.</li>
+          <li>If your decision rests on a document – a passport copy, a company register extract – choose <b>Attach evidence</b>.</li>
+          <li>Choose <b>False positive</b> or <b>True match</b>, write the rationale and choose <b>Propose for approval</b>. A reviewer takes it from there.</li>
+          <li>Need documents first? Choose <b>Need more information</b>: the case stays open under <i>More information</i> while you gather them. Need a decision from management? Choose <b>Escalate</b> and write what you need.</li>
+        </ol>
+        <p>Write the rationale so that someone who has never seen the case can follow your reasoning:</p>
+        <div class="example">
+          <p><b>Good:</b> <i>Not the listed person. Our consultant was born on 11 February 1984 in Rwanda and holds Rwandan passport PC123456. The listed person was born in 1961 and is a Syrian national. Only the family name is the same.</i></p>
+          <p><b>Too thin:</b> <i>Different person.</i></p>
+        </div>
+        <p>When one reason clears many alerts – for example a common name with no other detail in common – tick them under <b>All alerts</b> and choose <b>Propose false positive for …</b>. Use this only when the reason is true for every one of them.</p>
+        <h3>If you think you have found a true match</h3>
+        <p>Propose <b>True match</b> with your evidence, as for any other case. A reviewer – and, if your organisation has switched it on, a manager – confirms it. From there, follow your organisation's procedure: usually contracts and payments are put on hold and management informs the donor. Do not contact the party about the match before management has decided how to proceed.</p>
+        <p class="read-next"><b>Read next:</b> <a href="#parties">Populations and parties</a> · <a href="#importing">Adding parties in bulk</a> · <a href="#links">Linking people and companies</a> · <a href="#screening">Screening</a> · <a href="#check">Checking a name</a> · <a href="#review">Deciding possible matches</a> · <a href="#lists">Sanctions lists</a></p>
+      </section>
+
+      <section class="chapter" id="guide-reviewer">
+        <h2>For reviewers</h2>
+        <p class="lede-s">You are the second pair of eyes: every decision a screener proposes waits for you before it counts. Your role in Varde: <b>Reviewer</b>.</p>
+        <h3>Your routine</h3>
+        <p>Look at <i>Awaiting second review</i> on the Overview, or at <b>Review queue → To approve</b>, at least twice a week. Items still waiting after the overdue period – five days unless an administrator has changed it – are marked overdue, for you and for your manager.</p>
+        <h3>What to check before you approve</h3>
+        <ul>
+          <li>Does the rationale explain the decision with facts – dates, nationalities, numbers – rather than an impression?</li>
+          <li>Do those facts match the two records shown side by side?</li>
+          <li>Is evidence attached when the decision rests on a document?</li>
+          <li>Has the list entry changed since the alert was raised? The case says so when it has.</li>
+          <li>For a false positive on a common name: does the party's record hold enough details to tell the two apart? If it is too thin, reject the proposal and ask for the missing details.</li>
+          <li>For a true match: is the evidence strong enough for the organisation to stop payments on it?</li>
+        </ul>
+        <h3>Approving and rejecting</h3>
+        <ul>
+          <li><b>Approve</b> makes the decision final, with your note if you add one. For a true match when management sign-off is switched on, the button reads <b>Approve and send for sign-off</b>.</li>
+          <li><b>Reject</b> sends the case back to the person who proposed it. Say what is missing; the note is required.</li>
+        </ul>
+        <p>You cannot approve a decision you proposed yourself. Reviewers can also run screenings, check names and propose decisions; another reviewer then approves those.</p>
+        <p class="read-next"><b>Read next:</b> <a href="#review">Deciding possible matches</a> · <a href="#relations">Relationship assessment</a> · <a href="#check">Checking a name</a> · <a href="#reports">Reports</a></p>
+      </section>
+
+      <section class="chapter" id="guide-manager">
+        <h2>For managers</h2>
+        <p class="lede-s">You make sure the work is done by the right people and on time, and you take the decisions that belong to management. Your role in Varde: <b>Manager</b>.</p>
+        <p>Managers do not screen or decide cases unless they also hold the screener or reviewer role. They see everything the team does, including the audit trail.</p>
+        <h3>Your routine</h3>
+        <table>
+          <thead><tr><th>When</th><th>What to do</th></tr></thead>
+          <tbody>
+            <tr><td>Every week</td><td>The Overview shows a <i>Team</i> line when cases are escalated, unassigned or overdue. Open <b>Team</b> to see each person's open, overdue and finished work, and the work nobody owns.</td></tr>
+            <tr><td>When new alerts come in</td><td>On <b>Team</b>, select cases and choose <b>Assign to one person…</b> with a due date, or <b>Distribute</b> them evenly over the screeners.</td></tr>
+            <tr><td>When a case is escalated</td><td>Open it, read the note and choose <b>Answer and return the case</b>. You can give it to someone and set a due date at the same time.</td></tr>
+            <tr><td>When a confirmed match waits for sign-off</td><td>Read the case, then choose <b>Sign off confirmed match</b>, or <b>Refuse</b> with a note to send it back for a new decision. You can only sign off a case you neither proposed nor approved.</td></tr>
+            <tr><td>When someone joins</td><td>Their request appears on <b>Team</b>. Choose <b>Grant access</b> and the roles they need – no more.</td></tr>
+            <tr><td>When someone goes on leave</td><td>Choose <b>Delegate authority…</b> to give their role to a colleague for up to 90 days. The delegation ends by itself and can be withdrawn earlier.</td></tr>
+            <tr><td>When someone leaves</td><td>Give their open cases to someone else, then <b>Remove access</b>.</td></tr>
+            <tr><td>For management and donor reporting</td><td><b>Reports</b>: the alert register for a period, screening run reports and the relationship assessment.</td></tr>
+          </tbody>
+        </table>
+        <h3>What sign-off is for</h3>
+        <p>With <b>Confirmed matches need management sign-off</b> switched on – an administrator does this under <b>Settings → General</b> – a true match is final only after a manager who took no part in it has signed it off. This is usually the point at which payments stop and the donor is told, so it is a management decision rather than a casework one.</p>
+        <h3>Giving out roles</h3>
+        <p>Managers grant, remove and delegate the screener, reviewer, auditor and viewer roles. Administrators appoint administrators, managers and the data protection officer. Nobody can change their own roles, and every change is in the audit trail.</p>
+        <p class="read-next"><b>Read next:</b> <a href="#team">People, roles and the team</a> · <a href="#review">Deciding possible matches</a> · <a href="#reports">Reports</a> · <a href="#export">Exporting the network</a></p>
+      </section>
+
+      <section class="chapter" id="guide-admin">
+        <h2>For administrators</h2>
+        <p class="lede-s">You set Varde up and keep it in good order. Your role in Varde: <b>Administrator</b>.</p>
+        <p>An administrator can do everything, so keep the number small – two is enough to cover leave. Varde never lets the last active administrator lose that role.</p>
+        <h3>Setting up, step by step</h3>
+        <ol class="steps">
+          <li><b>Agree the basics</b> with management, IT and the data protection officer: who holds which role (see <a href="#who">Who does what</a>), where the database will live, and which populations you will screen, with what retention.</li>
+          <li><b>Create the database.</b> Install Varde, choose <b>Create a new shared database</b>, pick the network folder and enter the organisation's name. The first person to open a new database becomes its administrator.</li>
+          <li><b>Settings → General.</b> Check the organisation name; the alert review rules (four-eyes principle, management sign-off, when false positives are checked again, when cases become overdue); and the list rules (automatic download, screening after list changes, how often to check, when to warn about an old list). Save.</li>
+          <li><b>Settings → Branding.</b> Add your letterhead and logo so that reports carry your organisation's name.</li>
+          <li><b>Sanctions lists.</b> Choose <b>Update all</b> and check that every list has loaded. Decide whether to enable OpenSanctions (read its licence first), and create your own exclusion lists – only administrators can create lists.</li>
+          <li><b>Populations.</b> Create one for each group of parties – vendors, staff, consultants, partners – with the purpose, lawful basis and retention agreed with the data protection officer.</li>
+          <li><b>People.</b> Colleagues connect to the database and request access. Grant roles under <b>Settings → Users and roles</b>, or let a manager do it on the Team page. Appoint the managers and the data protection officer.</li>
+          <li><b>Automation.</b> Have a screener set up a regular screening under <b>Screening runs → Schedules</b>. Under <b>Settings → Automation</b>, register the Windows scheduled task on a computer that is on every morning, so that screenings and list updates run while Varde is closed.</li>
+          <li><b>Backups.</b> Make the first encrypted backup under <b>Settings → Backup</b> and keep the passphrase in the team's password safe. Check with IT that the network folder is in the organisation's own backups.</li>
+          <li><b>Training.</b> Ask everyone to do the exercises in the training workspace before they work with real data.</li>
+        </ol>
+        <h3>Keeping it in good order</h3>
+        <ul>
+          <li><b>Matching settings.</b> Keep the recommended settings unless you have a reason to change them. Every change is tested first and needs a reason; reports and the Overview say when settings other than the recommended ones are in use.</li>
+          <li><b>Updates.</b> When a new version upgrades the database, agree a moment with the team, make a backup and update everyone together.</li>
+          <li><b>People.</b> Remove access when someone leaves, and check the Team page for work nobody owns.</li>
+          <li><b>Lists.</b> The Overview warns when a list is out of date. If downloads are blocked, import the files by hand.</li>
+        </ul>
+        <p class="read-next"><b>Read next:</b> <a href="#install">Installing</a> · <a href="#first-start">The shared database</a> · <a href="#team">People, roles and the team</a> · <a href="#lists">Sanctions lists</a> · <a href="#matching">Matching settings</a> · <a href="#audit">Audit trail and backups</a> · <a href="#updates">Updating Varde</a></p>
+      </section>
+
+      <section class="chapter" id="guide-dpo">
+        <h2>For the data protection officer</h2>
+        <p class="lede-s">Screening processes personal data about people who, almost always, have done nothing wrong. You make sure Varde keeps only what it needs, for as long as it needs it, and that people can exercise their rights. Your role in Varde: <b>Data protection officer</b>.</p>
+        <h3>Before screening starts</h3>
+        <ul>
+          <li>Agree each population's purpose, lawful basis and retention period with the administrator – and with records management where archiving duties apply.</li>
+          <li>On <b>Data protection</b>, switch on <b>Log every time someone opens a party's record</b>, so that you can answer who has looked at a person's data.</li>
+          <li>On the same page, check how long quick checks are kept (365 days unless changed) and how long the match details of screening runs are kept (10 years unless changed).</li>
+        </ul>
+        <h3>Your routine</h3>
+        <table>
+          <thead><tr><th>When</th><th>What to do</th></tr></thead>
+          <tbody>
+            <tr><td>Every month</td><td><b>Data protection</b> lists the records past their retention period and those due in the next 90 days. Check that no legal hold applies – a confirmed match is flagged – and erase them with a reason. Clear old quick checks and old match details with the buttons on the same page.</td></tr>
+            <tr><td>When someone asks about their data</td><td><b>Log a data subject request</b> – access, rectification, erasure, restriction or objection. <b>Find all data about a person</b>, then <b>Create access report (Art. 15)</b> or <b>Erase selected (Art. 17)</b>. Requests must normally be answered within one month.</td></tr>
+            <tr><td>Once a year, or when asked</td><td>Print the <b>Record of processing</b> (GDPR Art. 30) for the populations.</td></tr>
+            <tr><td>After a network export</td><td>The audit trail shows who exported what, and when. Make sure the file is deleted when the assessment is finished.</td></tr>
+          </tbody>
+        </table>
+        <p>The data protection officer can also make and open encrypted backups, and read the audit trail. The audit trail never contains names or personal details, so it stays complete after erasure.</p>
+        <p class="read-next"><b>Read next:</b> <a href="#privacy">Data protection</a> · <a href="#parties">Populations and parties</a> · <a href="#audit">Audit trail and backups</a> · <a href="#export">Exporting the network</a></p>
+      </section>
+
+      <section class="chapter" id="guide-oversight">
+        <h2>For auditors, donors and viewers</h2>
+        <p class="lede-s">Varde is built so that someone who was not there can check the work afterwards. This guide is for internal and external auditors, donors and board members.</p>
+        <h3>Access for oversight</h3>
+        <dl class="terms">
+          <dt>Auditor</dt>
+          <dd>Reads everything – parties, alerts and decisions, reports, the Team page and the audit trail – but changes nothing. Suited to internal audit, and to an external auditor or donor monitor who works on the organisation's computers during a review.</dd>
+          <dt>Viewer</dt>
+          <dd>Sees the Overview and the status of the lists, without any personal data. Suited to board members and others who only need to see that screening is running.</dd>
+        </dl>
+        <p>Ask a manager or an administrator for the role. For a review visit, a manager can give it as a delegation that ends by itself after up to 90 days.</p>
+        <h3>What to check</h3>
+        <table>
+          <thead><tr><th>Question</th><th>Where to look</th></tr></thead>
+          <tbody>
+            <tr><td>Is everyone screened?</td><td>The Overview shows the parties under screening and how complete their data is. Compare the populations with the payment ledger, the payroll and the partner list.</td></tr>
+            <tr><td>Are the lists current?</td><td><b>Sanctions lists</b>: the last update of each list, and every version with its file's fingerprint. The Overview warns when a list is out of date.</td></tr>
+            <tr><td>Was screening done as planned?</td><td><b>Screening runs</b>: every run with its date, the list versions and the settings used, including runs after list changes.</td></tr>
+            <tr><td>Were decisions made properly?</td><td><b>All alerts</b>: take a sample and print the case reports. Check the rationale and the evidence, and that the person who proposed and the person who approved are different.</td></tr>
+            <tr><td>Were decisions made in time?</td><td><b>Review queue</b> and <b>Team</b>: open and overdue items.</td></tr>
+            <tr><td>Were settings changed?</td><td><b>Audit trail</b>: changes to the matching settings, each with its reason. Reports say whether the recommended settings were used.</td></tr>
+            <tr><td>Who could do what?</td><td><b>Team</b>: everyone's roles and delegations.</td></tr>
+            <tr><td>Is the record intact?</td><td><b>Audit trail → Verify integrity</b>.</td></tr>
+          </tbody>
+        </table>
+        <h3>If you receive a Varde report</h3>
+        <ul>
+          <li>Each report has a reference beginning VRD- and is registered in Varde with its SHA-256 fingerprint when it is created. To confirm that a PDF you were sent is genuine and unchanged, ask the organisation to check it with <b>Reports → Verify a PDF</b>: Varde says whether it is exactly the file it produced, when and by whom.</li>
+          <li>A screening certificate shows that a party was compared, on a given date, with the named versions of the lists, using the method described in the note at the end of the report.</li>
+          <li>It shows no more than that. A party can be linked to listed people through owners or directors that were never recorded; ask how the organisation collects ownership and control information (see <a href="#relations">Relationship assessment</a>).</li>
+          <li>Reports from the training workspace are marked as training and are not records of real screening.</li>
+        </ul>
+        <p class="read-next"><b>Read next:</b> <a href="#reports">Reports</a> · <a href="#audit">Audit trail and backups</a> · <a href="#review">Deciding possible matches</a> · <a href="#matching">Matching settings</a></p>
+      </section>
+
+      <section class="chapter" id="guide-it">
+        <h2>For IT support</h2>
+        <p class="lede-s">Varde is a desktop program that keeps its data in one file on a network share. It needs no server, no database engine and no administrator rights.</p>
+        <h3>Installing</h3>
+        <ul>
+          <li>Windows 10 or 11, 64-bit, about 400 MB. Varde installs per user under <code>%LOCALAPPDATA%\Programs\Varde</code>.</li>
+          <li><code>Varde-Setup-x.y.z.exe /S</code> installs silently; <code>/S /update</code> updates an existing installation silently and starts Varde again.</li>
+          <li>The installer is not code-signed, so SmartScreen and application control may stop it. Compare its SHA-256 with the fingerprint on the download page, then allow it – see <a href="#install">Installing</a>.</li>
+        </ul>
+        <h3>The network folder</h3>
+        <ul>
+          <li>A normal Windows (SMB) share on a server or NAS that is always on. The team needs read, write and create rights on the folder itself, not only on the file: Varde writes a temporary journal file next to the database while it saves.</li>
+          <li>Not a folder that OneDrive, SharePoint, Dropbox or Google Drive synchronises – syncing can damage a database that several people use.</li>
+          <li>Colleagues outside the office connect through the VPN.</li>
+          <li>Next to the database, the <code>Varde-files</code> folder holds evidence attachments and PDF reports. Both contain personal data: give access to the screening team only.</li>
+        </ul>
+        <h3>Sign-in</h3>
+        <p>Varde identifies people by their Windows account (<code>DOMAIN\user</code>) and has no passwords of its own. Everyone who uses Varde needs a personal account; shared accounts defeat the four-eyes principle.</p>
+        <h3>Network access</h3>
+        <p>Varde sends no data out: it only downloads lists and updates. Allow these hosts over HTTPS:</p>
+        <table>
+          <thead><tr><th>Host</th><th>Used for</th></tr></thead>
+          <tbody>
+            <tr><td><code>scsanctions.un.org</code></td><td>UN Security Council list</td></tr>
+            <tr><td><code>webgate.ec.europa.eu</code></td><td>EU consolidated list</td></tr>
+            <tr><td><code>sanctionslist.fcdo.gov.uk</code></td><td>UK sanctions list</td></tr>
+            <tr><td><code>sanctionslistservice.ofac.treas.gov</code></td><td>US OFAC lists</td></tr>
+            <tr><td><code>www.dfat.gov.au</code></td><td>Australian consolidated list</td></tr>
+            <tr><td><code>www.international.gc.ca</code></td><td>Canadian consolidated list</td></tr>
+            <tr><td><code>apigwext.worldbank.org</code></td><td>World Bank debarment list</td></tr>
+            <tr><td><code>data.opensanctions.org</code></td><td>OpenSanctions (only if enabled)</td></tr>
+            <tr><td><code>ebazine.github.io</code></td><td>Update feed and website</td></tr>
+            <tr><td><code>github.com</code>, <code>*.githubusercontent.com</code></td><td>Downloading new versions of Varde</td></tr>
+          </tbody>
+        </table>
+        <p>If list sites cannot be allowed, the team can download the files in a browser and import them by hand.</p>
+        <h3>The scheduled task</h3>
+        <p>An administrator registers a daily Windows scheduled task from <b>Settings → Automation</b>. It starts Varde on that computer at the chosen time (06:30 by default) to run due screenings and list updates, as the person who registered it – so choose a computer that is on and signed in at that time. Several computers may register the task: they share the database, and only one of them runs each job.</p>
+        <h3>Updates</h3>
+        <ul>
+          <li>Varde checks for new versions once a day; each person installs updates on their own computer, without administrator rights.</li>
+          <li>When a version upgrades the database, older versions can no longer open it. Update the whole team at the same time.</li>
+          <li>Administrators can switch the update check off for the team, or point Varde to your own update feed (https only) – a copy of this site's <code>latest.json</code> with the installer's address, size and SHA-256. Varde checks every downloaded installer against that fingerprint.</li>
+        </ul>
+        <h3>Backups and removal</h3>
+        <p>Include the database folder and <code>Varde-files</code> in the organisation's backups. Varde's own backups (<code>.ssbk</code>) are encrypted with a passphrase. Uninstalling Varde leaves the database and its files untouched.</p>
+        <p class="read-next"><b>Read next:</b> <a href="#install">Installing</a> · <a href="#first-start">The shared database</a> · <a href="#updates">Updating Varde</a> · <a href="#troubleshooting">Troubleshooting</a></p>
+      </section>
+
+      <!-- ============================== REFERENCE ============================== -->
+
+      <p class="part-head">Reference</p>
+
       <section class="chapter" id="install">
         <h2>Installing</h2>
+        <p class="for">For <b>everyone</b> installing Varde; <b>IT support</b> see also the silent options below.</p>
         <h3>What you need</h3>
         <ul>
           <li>Windows 10 or 11, 64-bit, with about 400 MB of free disk space.</li>
@@ -101,12 +382,13 @@
 
       <section class="chapter" id="first-start">
         <h2>The shared database</h2>
+        <p class="for">For <b>administrators</b> and <b>IT support</b>, and for anyone connecting for the first time.</p>
         <p>The first time Varde starts, it asks for a database. A team works in one database; every person runs Varde on their own computer and opens the same file.</p>
         <dl class="terms">
           <dt>Create a new shared database</dt>
           <dd>Choose a network folder and the name of your organisation. Varde creates <code>varde.db</code> there, and you become its first administrator.</dd>
           <dt>Connect to an existing database</dt>
-          <dd>A colleague has already set it up: choose the <code>varde.db</code> file (or <code>sanctions-screener.db</code> from earlier versions). If you are new to the team, Varde asks an administrator or manager to give you a role.</dd>
+          <dd>A colleague has already set it up: choose the <code>varde.db</code> file (or <code>sanctions-screener.db</code> from earlier versions). If you are new to the team, choose <b>Request access</b>; an administrator or manager then gives you a role.</dd>
           <dt>Practise in the training workspace first</dt>
           <dd>Opens a separate workspace with fictional parties and lists on this computer only. See <a href="#training">Training workspace</a>.</dd>
         </dl>
@@ -122,31 +404,49 @@
 
       <section class="chapter" id="team">
         <h2>People, roles and the team</h2>
-        <p>Varde knows who you are from your Windows sign-in; there are no separate passwords. What you can do depends on your roles.</p>
-        <table>
-          <thead><tr><th>Role</th><th>Can</th></tr></thead>
+        <p class="for">For <b>managers</b> and <b>administrators</b>; everyone can see here what their role allows.</p>
+        <p>Varde knows who you are from your Windows sign-in; there are no separate passwords. What you can do depends on your roles, in three tiers: <i>leadership</i> (administrator, manager), <i>casework</i> (screener, reviewer) and <i>oversight</i> (data protection officer, auditor, viewer).</p>
+        <div class="scroll-x">
+        <table class="matrix">
+          <thead><tr><th>Task</th><th>Screener</th><th>Reviewer</th><th>Manager</th><th>Admin&shy;istrator</th><th>Data protection officer</th><th>Auditor</th><th>Viewer</th></tr></thead>
           <tbody>
-            <tr><td>Administrator</td><td>Everything, including advanced and matching settings, branding, list sources and update settings, and appointing managers, administrators and the data protection officer.</td></tr>
-            <tr><td>Manager</td><td>Give out cases and name checks with due dates, spread unassigned work evenly, grant and delegate the screener, reviewer, auditor and viewer roles, answer escalations, sign off confirmed matches, export networks.</td></tr>
-            <tr><td>Screener</td><td>Add and import parties, record links between them, run screening, check names, propose decisions, escalate a case, export networks.</td></tr>
-            <tr><td>Reviewer</td><td>Approve or reject proposed decisions – never their own – and export networks.</td></tr>
-            <tr><td>Data protection officer</td><td>Retention, erasure and access requests.</td></tr>
-            <tr><td>Auditor, viewer</td><td>Read the records; auditors also read the audit trail and the team's workload.</td></tr>
+            <tr><td>See the Overview and the status of the lists</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td></tr>
+            <tr><td>See parties, alerts, screening runs and relations</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td></td></tr>
+            <tr><td>Check a name; run a screening</td><td class="y">Yes</td><td class="y">Yes</td><td></td><td class="y">Yes</td><td></td><td></td><td></td></tr>
+            <tr><td>Add, import and edit parties; record links</td><td class="y">Yes</td><td></td><td></td><td class="y">Yes</td><td></td><td></td><td></td></tr>
+            <tr><td>Update lists, import list files, edit entries of own lists</td><td class="y">Yes</td><td></td><td></td><td class="y">Yes</td><td></td><td></td><td></td></tr>
+            <tr><td>Set up scheduled screenings</td><td class="y">Yes</td><td></td><td></td><td class="y">Yes</td><td></td><td></td><td></td></tr>
+            <tr><td>Propose decisions; escalate a case</td><td class="y">Yes</td><td class="y">Yes</td><td></td><td class="y">Yes</td><td></td><td></td><td></td></tr>
+            <tr><td>Approve or reject decisions (never their own)</td><td></td><td class="y">Yes</td><td></td><td class="y">Yes</td><td></td><td></td><td></td></tr>
+            <tr><td>Allocate work; answer escalations; sign off confirmed matches</td><td></td><td></td><td class="y">Yes</td><td class="y">Yes</td><td></td><td></td><td></td></tr>
+            <tr><td>Grant and delegate the screener, reviewer, auditor and viewer roles</td><td></td><td></td><td class="y">Yes</td><td class="y">Yes</td><td></td><td></td><td></td></tr>
+            <tr><td>Create reports; verify a PDF</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td></td></tr>
+            <tr><td>Export networks</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td></td><td></td><td></td></tr>
+            <tr><td>See the Team page</td><td></td><td></td><td class="y">Yes</td><td class="y">Yes</td><td></td><td class="y">Yes</td><td></td></tr>
+            <tr><td>Read the audit trail</td><td></td><td></td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td></td></tr>
+            <tr><td>See the Data protection page</td><td></td><td></td><td></td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td></td></tr>
+            <tr><td>Erase records; handle data subject requests; change data protection settings</td><td></td><td></td><td></td><td class="y">Yes</td><td class="y">Yes</td><td></td><td></td></tr>
+            <tr><td>Make and open backups</td><td></td><td></td><td></td><td class="y">Yes</td><td class="y">Yes</td><td></td><td></td></tr>
+            <tr><td>Appoint administrators, managers and the DPO; change settings, matching settings and branding; create own lists; register the scheduled task</td><td></td><td></td><td></td><td class="y">Yes</td><td></td><td></td><td></td></tr>
           </tbody>
         </table>
-        <p>A person can hold several roles. Nobody can give a role to themselves.</p>
+        </div>
+        <p>A person can hold several roles. Nobody can give a role to themselves, and the last active administrator cannot be removed.</p>
+        <h3>Getting access</h3>
+        <p>A colleague who opens the database without a role sees <i>You don't have access to this database yet</i> and sends an access request. The request appears on the <b>Team</b> page and under <b>Settings → Users and roles</b>. A manager grants casework and oversight roles; an administrator can grant any role, and can also add someone directly by their Windows account (<code>DOMAIN\username</code>).</p>
         <h3>The Team page</h3>
-        <p><b>Team</b> shows each person's open, overdue and finished work, the work nobody owns, access requests, and all roles and delegations. From here a manager can:</p>
+        <p><b>Team</b> shows each person's open, overdue and finished work, the work nobody owns, access requests, and all roles and delegations. Auditors see it read-only. From here a manager can:</p>
         <ul>
-          <li><b>Assign</b> cases and name checks to one person, with a due date, or <b>Distribute</b> unassigned work evenly over the screeners.</li>
-          <li><b>Change roles</b> of a colleague, and approve requests from new colleagues.</li>
-          <li><b>Delegate authority</b> for up to 90 days – for example an acting reviewer while a colleague is on leave. A delegation ends by itself and can be withdrawn earlier.</li>
+          <li><b>Assign to one person…</b> gives cases and name checks to one person, with a due date; <b>Distribute</b> spreads unassigned work evenly over the screeners.</li>
+          <li><b>Grant access</b> to new colleagues, change roles, and <b>Remove access</b> when someone leaves. Their open cases are not given back automatically: reassign them first.</li>
+          <li><b>Delegate authority…</b> for up to 90 days – for example an acting reviewer while a colleague is on leave. A delegation ends by itself and can be withdrawn earlier. Administrator rights cannot be delegated.</li>
         </ul>
-        <p>Every change is recorded in the audit trail.</p>
+        <p>Screeners and reviewers take free cases themselves with <b>Take this case</b> in the review queue. Every change of roles, delegation and assignment is recorded in the audit trail.</p>
       </section>
 
       <section class="chapter" id="lists">
         <h2>Sanctions lists</h2>
+        <p class="for">For <b>screeners</b> and <b>administrators</b>.</p>
         <p>The <b>Sanctions lists</b> page shows each list, its current version and when it was last updated.</p>
         <table>
           <thead><tr><th>List</th><th>Published by</th></tr></thead>
@@ -171,11 +471,12 @@
         <h3>When a download is blocked</h3>
         <p>Some office networks block downloads from government websites. Then choose <b>Publisher's page</b>, download the file in your browser, and use <b>Import file</b>. Varde reads every Excel version (.xlsx, .xls, .xlsb), OpenDocument, CSV and XML, recognises the format from the content and shows each step – reading, parsing, applying – with counts. It warns when the newest entry in a file is more than 120 days old, which usually means an outdated copy.</p>
         <h3>Your own lists</h3>
-        <p><b>Create own list</b> makes an exclusion list of your own – for example suppliers your organisation has barred, or a donor's list. Add entries by hand, or import them from Excel, CSV, JSON or rows pasted from Excel (<b>Excel template</b> gives a ready-made sheet). Own lists are screened like the official ones and can be exported.</p>
+        <p>An administrator can choose <b>Create own list</b> to make an exclusion list of your own – for example suppliers your organisation has barred, or a donor's list. Screeners then add entries by hand, or import them from Excel, CSV, JSON or rows pasted from Excel (<b>Excel template</b> gives a ready-made sheet). Own lists are screened like the official ones and can be exported.</p>
       </section>
 
       <section class="chapter" id="parties">
         <h2>Populations and parties</h2>
+        <p class="for">For <b>screeners</b>; the <b>data protection officer</b> agrees each population's purpose and retention.</p>
         <p>On <b>Screened parties</b>, parties are grouped in <b>populations</b>. A population records why the data is processed (its purpose and lawful basis) and how long it is kept after the relationship ends. Create one with <b>New population</b>.</p>
         <h3>Adding a party by hand</h3>
         <p><b>Add party</b> opens a form for an organisation or an individual. The more you fill in, the better Varde can tell namesakes apart:</p>
@@ -192,6 +493,7 @@
 
       <section class="chapter" id="importing">
         <h2>Adding parties in bulk</h2>
+        <p class="for">For <b>screeners</b>.</p>
         <p><b>Import or paste…</b> on the Screened parties page offers three ways in. Nothing is saved until you have checked it.</p>
         <dl class="terms">
           <dt>Spreadsheet or CSV</dt>
@@ -214,6 +516,7 @@
 
       <section class="chapter" id="links">
         <h2>Linking people and companies</h2>
+        <p class="for">For <b>screeners</b>.</p>
         <p>A consultant usually works through a company; a vendor has owners and directors. Recording these links lets Varde see who really receives your money.</p>
         <h3>From a party</h3>
         <p>In the party panel, choose <b>Link company or person</b>.</p>
@@ -246,16 +549,18 @@
 
       <section class="chapter" id="screening">
         <h2>Screening</h2>
+        <p class="for">For <b>screeners</b> and <b>reviewers</b>; <b>administrators</b> register the scheduled task.</p>
         <p><b>Screen parties now</b> on the Overview, or <b>Screen now</b> on a population, compares every active party with every entry of every enabled list. Each run records who started it, the threshold, the engine version, all matching settings and the exact version of each list – enough to reproduce or defend the result later.</p>
         <h3>How names are compared</h3>
         <p>Names are transliterated to Latin script and split into parts; titles and common company words count less. Name parts are paired regardless of their order and scored with Jaro-Winkler similarity and Damerau-Levenshtein edit distance, with a bonus for parts that sound alike (Double Metaphone). The name score is then raised or lowered by date of birth, nationality or country, identifier numbers, type and gender. A score at or above the alert threshold (82 by default) raises an alert.</p>
         <h3>Scheduled screening</h3>
-        <p>On <b>Screening runs → Schedules</b>, set up a regular screening, for example monthly. To run schedules and list updates while Varde is closed, register the Windows scheduled task there (06:30 by default). With <b>Keep running in the system tray when the window is closed</b> on, Varde also runs them while you work in other programs.</p>
+        <p>On <b>Screening runs → Schedules</b>, set up a regular screening, for example monthly. To run schedules and list updates while Varde is closed, an administrator registers a daily Windows scheduled task under <b>Settings → Automation</b> (06:30 by default). With <b>Keep running in the system tray when the window is closed</b> on, Varde also runs them while you work in other programs.</p>
         <p>The <b>Screening runs</b> page lists every run – manual, scheduled, after a list change, and quick checks – with its results.</p>
       </section>
 
       <section class="chapter" id="check">
         <h2>Checking a name</h2>
+        <p class="for">For <b>screeners</b> and <b>reviewers</b>.</p>
         <p><b>Check a name</b> – or the search box at the top of every page – checks one name before you sign a contract, make a payment or hire someone.</p>
         <figure class="shot"><img src="assets/img/check.webp" width="1440" height="900" alt="Check a name with results from the sanctions lists and from the organisation's own records." loading="lazy"></figure>
         <ul>
@@ -264,20 +569,22 @@
           <li>Each result shows how the names compare part by part and what raised or lowered the score.</li>
           <li><b>Save as PDF record</b> keeps a dated record of the check; <b>Add to our records…</b> adds the party you checked to a population.</li>
         </ul>
-        <p>Every check is logged. Possible matches from a check go to the review queue like any other alert.</p>
+        <p>Every check is logged. Possible matches from a check appear in the review queue under <i>Name checks</i>, where you raise them as an alert or close the check with a reason.</p>
       </section>
 
       <section class="chapter" id="review">
         <h2>Deciding possible matches</h2>
-        <p>The <b>Review queue</b> holds everything waiting for a decision – from screenings, list changes, relationship checks and name checks – sorted by urgency. Move through it with <kbd>J</kbd> and <kbd>K</kbd> or the arrow keys. <b>All alerts</b> is the register of every alert and its decision.</p>
+        <p class="for">For <b>screeners</b>, <b>reviewers</b> and <b>managers</b>; <b>administrators</b> set the review rules.</p>
+        <p>The <b>Review queue</b> holds everything waiting for a decision – from screenings, list changes, relationship checks and name checks – sorted by urgency. Its tabs show first review, items to approve, name checks and cases waiting for more information; <b>My cases</b> shows only yours. Move through it with <kbd>J</kbd> and <kbd>K</kbd> or the arrow keys. <b>All alerts</b> is the register of every alert and its decision.</p>
         <figure class="shot"><img src="assets/img/review.webp" width="1440" height="900" alt="The review queue with a party and a list entry compared side by side and the decision bar." loading="lazy"></figure>
         <h3>Four eyes</h3>
         <ol class="steps">
           <li>The screener compares the party with the list entry – names, dates of birth, nationality, identifiers, addresses – and attaches evidence if useful.</li>
-          <li>The screener proposes <b>True match</b> or <b>False positive</b> with a reason, or marks the case <b>More information needed</b>.</li>
-          <li>A reviewer – never the person who proposed – approves or rejects the proposal.</li>
-          <li>If the administrator has switched on <b>A manager signs off confirmed matches</b>, a true match then waits for a manager who neither proposed nor approved it.</li>
+          <li>The screener proposes <b>True match</b> or <b>False positive</b> with a rationale, or marks the case <b>Need more information</b>.</li>
+          <li>A reviewer – never the person who proposed – approves or rejects the proposal. A rejection needs a note and returns the case to the proposer.</li>
+          <li>If an administrator has switched on <b>Confirmed matches need management sign-off</b>, a true match then waits for a manager who neither proposed nor approved it.</li>
         </ol>
+        <p>The rules are set under <b>Settings → General → Alert review</b>. The <b>Four-eyes principle</b> is on by default; switch it off only if a single person does all the screening. Decisions are then closed in one step, and the change is recorded in the audit trail. The same section sets after how many days an item is marked overdue (5 by default).</p>
         <h3>Escalating</h3>
         <p>A screener or reviewer who needs a decision from management chooses <b>Escalate</b> and writes a note. The manager's answer is recorded in the case, which then returns to the queue.</p>
         <h3>False positives later</h3>
@@ -288,6 +595,7 @@
 
       <section class="chapter" id="relations">
         <h2>Relationship assessment</h2>
+        <p class="for">For <b>screeners</b>, <b>reviewers</b> and <b>managers</b>.</p>
         <p>On <b>Relations</b>, choose a party to see its network as a graph, and <b>Assess relations</b> to apply the rules below to everyone. Findings go to the review queue.</p>
         <figure class="shot"><img src="assets/img/relations.webp" width="1440" height="900" alt="A company's network: owners, their possible matches on lists, and the findings of the relationship assessment." loading="lazy"></figure>
         <dl class="terms">
@@ -307,6 +615,7 @@
 
       <section class="chapter" id="export">
         <h2>Exporting the network</h2>
+        <p class="for">For <b>screeners</b>, <b>reviewers</b> and <b>managers</b> who investigate further in other tools.</p>
         <p><b>Relations → Export network</b> writes the network to a file for further assessment and investigation in other tools.</p>
         <figure class="shot"><img src="assets/img/export.webp" width="1440" height="900" alt="The Export network dialog with scope, contents, details and the eight formats." loading="lazy"></figure>
         <ul>
@@ -331,7 +640,8 @@
 
       <section class="chapter" id="reports">
         <h2>Reports</h2>
-        <p>PDF reports are saved in the shared reports folder and registered with a SHA-256 fingerprint. <b>Reports → Verify a PDF</b> tells whether a PDF someone shows you is exactly the one Varde produced, and when and by whom.</p>
+        <p class="for">For <b>everyone who creates reports</b>, and for <b>donors and auditors</b> who receive them.</p>
+        <p>PDF reports are saved in the shared reports folder and registered with a SHA-256 fingerprint. Each has a reference beginning VRD- (TR- in the training workspace). <b>Reports → Verify a PDF</b> tells whether a PDF someone shows you is exactly the one Varde produced, and when and by whom.</p>
         <table>
           <thead><tr><th>Report</th><th>From</th></tr></thead>
           <tbody>
@@ -350,6 +660,7 @@
 
       <section class="chapter" id="matching">
         <h2>Matching settings</h2>
+        <p class="for">For <b>administrators</b>, and <b>auditors</b> checking how matching was set.</p>
         <p>Varde's recommended settings suit most organisations. An administrator can change them under <b>Settings → Matching</b>: the alert threshold, the methods used to compare names, the weight of name parts, how much date of birth, country and identifiers count, how candidates are found, and the relationship rules.</p>
         <ul>
           <li>Each value shows the risk of changing it – some changes can make Varde miss real matches.</li>
@@ -361,10 +672,13 @@
 
       <section class="chapter" id="privacy">
         <h2>Data protection</h2>
+        <p class="for">For the <b>data protection officer</b> and <b>administrators</b>.</p>
         <p>Screening processes personal data, so Varde builds in the GDPR's main duties. Each population records the purpose of the processing, its lawful basis and how long data is kept after the relationship ends.</p>
         <ul>
           <li><b>Data protection</b> lists parties past their retention period, and those due in the next 90 days. The data protection officer erases them after checking that no legal hold applies – for example a confirmed match.</li>
-          <li><b>Find all data about a person</b> collects everything held about someone. <b>Create access report (Art. 15)</b> answers an access request; <b>Erase selected (Art. 17)</b> erases. Requests are logged; they must normally be answered within one month.</li>
+          <li><b>Find all data about a person</b> collects everything held about someone. <b>Create access report (Art. 15)</b> answers an access request; <b>Erase selected (Art. 17)</b> erases. <b>Log a data subject request</b> records access, rectification, erasure, restriction and objection requests; they must normally be answered within one month.</li>
+          <li><b>Log every time someone opens a party's record</b> (recommended) lets you answer who has looked at a person's data.</li>
+          <li>Quick checks are kept for 365 days and the match details of screening runs for 10 years unless you change this; the page has buttons to clear older ones.</li>
           <li><b>Record of processing</b> prints the record of processing activities for your populations.</li>
           <li>The audit trail never stores names or personal details, so it survives erasure intact.</li>
         </ul>
@@ -373,26 +687,42 @@
 
       <section class="chapter" id="audit">
         <h2>Audit trail and backups</h2>
+        <p class="for">For <b>auditors</b>, <b>managers</b>, the <b>data protection officer</b> and <b>administrators</b>.</p>
         <h3>Audit trail</h3>
         <p><b>Audit trail</b> lists every action, by whom and from which computer. Entries are chained with SHA-256 hashes: changing or deleting any entry breaks the chain, and <b>Verify integrity</b> shows where.</p>
         <h3>Backups</h3>
-        <p>Under <b>Settings → Backup</b>, choose a backup folder and a passphrase of at least 12 characters, then <b>Back up now</b>. Backups are encrypted (<code>.ssbk</code> files). Keep the passphrase in the team's password safe; a lost passphrase cannot be recovered.</p>
+        <p>Under <b>Settings → Backup</b> (administrators and the data protection officer), choose a backup folder and a passphrase of at least 12 characters, then <b>Back up now</b>. Backups are encrypted (<code>.ssbk</code> files). Keep the passphrase in the team's password safe; a lost passphrase cannot be recovered.</p>
         <p>To restore, choose <b>Choose backup…</b> under Settings → Backup: Varde decrypts it to a database file next to the backup. Connect to that file from the start screen to inspect or use it.</p>
         <p>Back up the database folder with your organisation's normal backups as well.</p>
       </section>
 
       <section class="chapter" id="training">
         <h2>Training workspace</h2>
+        <p class="for">For <b>everyone</b> new to Varde, and for <b>trainers</b>.</p>
         <p>The training workspace is a separate database on your own computer with fictional parties and a fictional sanctions list. Open it from the start screen, or with <b>Training workspace</b> at the bottom of the menu.</p>
         <ul>
           <li><b>Training exercises</b> walk through the work step by step: screen all parties, decide every possible match, approve as the second officer, find the company owned by listed persons, check a name and record the outcome, issue a screening certificate, add a party to your own exclusion list and test a change to the matching settings. Progress is read from what you do; there is nothing to submit.</li>
           <li>You can act as the screener and as a fictional second officer, so you can practise four-eyes decisions alone. Model answers explain each case.</li>
           <li>Reports from the training workspace are marked as training. <b>Start again</b> resets it.</li>
         </ul>
+        <h3>Which exercises for whom</h3>
+        <table>
+          <thead><tr><th>Group</th><th>Exercises</th></tr></thead>
+          <tbody>
+            <tr><td>Screeners</td><td>All of them, in order.</td></tr>
+            <tr><td>Reviewers</td><td>Screen all parties, decide every possible match, approve as the second officer, find the company owned by listed persons.</td></tr>
+            <tr><td>Managers</td><td>Decide every possible match and approve as the second officer, to know what a good decision looks like; issue a screening certificate.</td></tr>
+            <tr><td>Administrators</td><td>All of them, including testing a change to the matching settings.</td></tr>
+            <tr><td>Auditors and donors</td><td>Screen all parties and issue a screening certificate, to see what a record contains and how it is made.</td></tr>
+          </tbody>
+        </table>
+        <h3>For trainers</h3>
+        <p>A first session of about 90 minutes works well: ten minutes on why the organisation screens and what a match would mean for it; an hour on the exercises in pairs, one person as screener and one as second officer; and twenty minutes going through the model answers together, with the rationales people wrote. Each person's training workspace is on their own computer, so nothing they do reaches the real database.</p>
       </section>
 
       <section class="chapter" id="updates">
         <h2>Updating Varde</h2>
+        <p class="for">For <b>everyone</b>; <b>administrators</b> and <b>IT support</b> coordinate updates that upgrade the database.</p>
         <p>Varde looks for a new version once a day and shows <b>Varde x.y is available</b> at the bottom of the menu when there is one. You can also check under <b>About Varde</b> or <b>Settings → General → Varde updates</b>.</p>
         <ol class="steps">
           <li>Open the message to read what is new.</li>
@@ -408,9 +738,16 @@
 
       <section class="chapter" id="troubleshooting">
         <h2>Troubleshooting</h2>
+        <p class="for">For <b>everyone</b>.</p>
         <dl class="terms">
           <dt>Windows protected your PC</dt>
           <dd>The installer is not yet code-signed. Choose <b>More info → Run anyway</b>, or unblock the file first – see <a href="#install">Installing</a>.</dd>
+          <dt>"You don't have access to this database yet"</dt>
+          <dd>Send the access request, then ask a manager or an administrator to give you a role. Choose <b>Check again</b> once they have.</dd>
+          <dt>A page or button is missing</dt>
+          <dd>Varde shows only what your roles allow – see the table in <a href="#team">People, roles and the team</a>. Ask a manager or an administrator if you need more.</dd>
+          <dt>"Waiting for a second officer"</dt>
+          <dd>You proposed this decision, so you cannot approve it yourself. Another reviewer must approve it.</dd>
           <dt>"This database was created by a newer version of Varde"</dt>
           <dd>A colleague has upgraded the shared database. Update Varde from the start screen, or download the newest version from the website.</dd>
           <dt>A list cannot be downloaded</dt>
@@ -421,10 +758,54 @@
           <dd>The PDF is a scan without a text layer. Run text recognition (OCR) on it first, or type or paste the names.</dd>
           <dt>Varde cannot open the database on the network folder</dt>
           <dd>Check that the share is reachable (and the VPN connected), and that you have read and write access to the folder, not only to the file.</dd>
+          <dt>Scheduled screenings did not run</dt>
+          <dd>The Windows scheduled task runs on the computer where it was registered. Check under <b>Settings → Automation</b> that it is registered, and that the computer was on and signed in at that time.</dd>
           <dt>The update check fails</dt>
           <dd>Varde needs to reach <code>ebazine.github.io</code> and <code>github.com</code>. Ask IT to allow them, or download new versions from this website.</dd>
           <dt>Something else</dt>
           <dd>Report it on <a href="https://github.com/ebazine/varde/issues">GitHub</a>. Please do not include personal data from your database.</dd>
+        </dl>
+      </section>
+
+      <section class="chapter" id="glossary">
+        <h2>Glossary</h2>
+        <dl class="terms">
+          <dt>Alert, possible match</dt>
+          <dd>A party whose score against a list entry reached the alert threshold. It waits in the review queue for a decision.</dd>
+          <dt>Alert threshold</dt>
+          <dd>The score, from 0 to 100, at which a comparison raises an alert. 82 by default.</dd>
+          <dt>Delegation</dt>
+          <dd>A role given for a fixed period of up to 90 days, for example to cover leave. It ends by itself.</dd>
+          <dt>Escalation</dt>
+          <dd>A case sent to management with a question. The answer is recorded in the case.</dd>
+          <dt>False positive</dt>
+          <dd>A possible match that turned out to be someone else – a namesake.</dd>
+          <dt>Fingerprint (SHA-256)</dt>
+          <dd>A code calculated from a file's exact content. If one character changes, the fingerprint changes. Varde uses fingerprints for list versions, reports, imports, exports and the audit trail.</dd>
+          <dt>Four eyes</dt>
+          <dd>Every decision is proposed by one person and approved by another.</dd>
+          <dt>List entry</dt>
+          <dd>One person or organisation on a sanctions or debarment list, with the names and details the publisher gives.</dd>
+          <dt>List version</dt>
+          <dd>A dated copy of a list as it was downloaded or imported, kept with its fingerprint.</dd>
+          <dt>Name check</dt>
+          <dd>A check of one name, usually before a contract or a payment, recorded as a quick check.</dd>
+          <dt>Own list</dt>
+          <dd>An exclusion list your organisation keeps itself, screened like the official lists.</dd>
+          <dt>Party</dt>
+          <dd>A person or organisation you screen: a supplier, staff member, consultant, partner, or one of their owners or directors.</dd>
+          <dt>Population</dt>
+          <dd>A group of parties kept for one purpose, with one lawful basis and retention period – for example <i>Vendors</i>.</dd>
+          <dt>Retention period</dt>
+          <dd>How long a party's data is kept after the relationship ends, before it is erased.</dd>
+          <dt>Screening run</dt>
+          <dd>One comparison of parties with the current list versions, recorded with its settings.</dd>
+          <dt>Sign-off</dt>
+          <dd>The final confirmation of a true match by a manager who took no part in the decision, when the organisation has switched it on.</dd>
+          <dt>The 50 % rule</dt>
+          <dd>An organisation owned 50 % or more, directly or indirectly, by listed persons is treated as listed itself.</dd>
+          <dt>True match</dt>
+          <dd>A possible match confirmed as the listed person or organisation.</dd>
         </dl>
       </section>
     </main>
