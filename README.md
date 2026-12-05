@@ -38,7 +38,7 @@ Elies Bazine and contributors · Version 1.5.0 · Licence: [EUPL-1.2](LICENSE)
 
 ## Install
 
-Run `Varde-Setup-1.4.0.exe`. It installs per user (no administrator rights) under
+Run `Varde-Setup-1.5.0.exe`. It installs per user (no administrator rights) under
 `%LOCALAPPDATA%\Programs\Varde` and shows the licence first. While the files are copied, the
 installer shows a short series of screens about what Varde does (silent installs with `/S` skip them). The installer is not code-signed, so
 Windows SmartScreen asks for confirmation the first time ("More info" → "Run anyway").
@@ -72,7 +72,7 @@ database with the new version runs the upgrade; existing data and roles are kept
 | Data protection officer | Oversight | Retention, erasure and access requests |
 | Auditor / Viewer | Oversight | Read the records and the audit trail |
 
-When **Settings → General → "A manager signs off confirmed matches"** is on, an approved true match
+When **Settings → General → "Confirmed matches need management sign-off"** is on, an approved true match
 waits for sign-off by a manager who neither proposed nor approved it before the party is marked as
 a match. The Team page shows each person's open, overdue and finished work, the work nobody owns,
 and all roles and delegations; every change goes to the audit trail.
