@@ -1,0 +1,41 @@
+Varde 1.5 – what is new
+=======================
+
+People linked to companies
+- Link a consultant to the firm they work through, a staff member to an employer, and a vendor
+  or partner to its owners, directors, signatories, staff and consultants. New link types:
+  consultant / contractor through, agent or representative, subcontractor, sole proprietor and
+  partner, next to the owner, director, manager, signatory, family and associate links.
+- Each link can carry a role or title, a period (from – until), an ownership share and the
+  source of the information. Links are shown from each party's side: "Consultant / contractor
+  through Imena Consulting Ltd · Lead consultant · since 2024-03".
+- Link to a party already in Varde, add the company as a new party (it is screened straight
+  away, under "Linked companies and people"), or record a name only.
+- When you add an individual, the form asks for the company they work for or through.
+- Imports: a "Company", "Employer", "Consulting firm", "Director" or "Owner" column links each
+  row. Existing companies are matched by registration number or name; new ones are added once.
+- Pasted text and documents: a person named next to a company is suggested as linked to it.
+- The relationship assessment flags anyone working through a listed company (or one with a
+  possible match), and a company that engages a listed person. A switch for this is under
+  Settings → Matching → Relationship rules. Links that have ended count one level lower.
+
+Network exports for investigation
+- Relations → Export network: a party's network (1–4 steps), a population, or everyone linked
+  or matched, with list matches if you want them, as a Maltego graph (.mtgx), GraphML, GEXF,
+  PG property graph (.pg and PG-JSON), Neo4j Cypher, Excel (entities and links) or CSV.
+- Dates of birth, ID numbers and addresses are included only when you choose so. Every export
+  is recorded in the audit trail with its SHA-256 fingerprint.
+
+Reports
+- Name checks, certificates, run reports and case reports end with a two-line note on the
+  matching method and settings used (engine, settings version and fingerprint, threshold,
+  and any changed values). Every run now records all of its matching settings.
+
+Also from 1.4: managers who allocate work and authority, imports from any Excel version, PDF,
+Word or pasted text, and name checks against your own records as well as the lists.
+
+Upgrading
+- This version upgrades the shared database (schema 4). Install it on every computer in the
+  team; older versions cannot open the database afterwards.
+
+Varde is free and open source software under the EUPL-1.2.

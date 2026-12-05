@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+demo-share/
+*.db
+*.db-wal
+*.db-shm
+*.ssbk
+.DS_Store
+Thumbs.db

@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varde manual – version 1.5.0</title>
+<meta name="description" content="How to install and use Varde: the shared database, roles, sanctions lists, importing parties, links between people and companies, screening, deciding matches, reports, data protection and updates.">
+<link rel="icon" href="assets/cairn.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/varde.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-head">
+    <a class="mark" href="./" aria-label="Varde, home"><svg class="" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(0,-3.5)"><polygon points="11,58 12.5,50 30,47.5 52,49.5 53.5,58" fill="var(--slab)" stroke="var(--slab)" stroke-width="1.6" stroke-linejoin="round"/><polygon points="16.5,44.5 18.5,38 36,35.5 48,37.5 47.5,44.5" fill="var(--slab)" stroke="var(--slab)" stroke-width="1.6" stroke-linejoin="round"/><polygon points="19.5,32.5 21.5,26.5 38,24.5 44.5,27 43.5,32.5" fill="var(--slab)" stroke="var(--slab)" stroke-width="1.6" stroke-linejoin="round"/><polygon points="25,21.5 27.5,15 36,13 40.5,16 39.5,21.5" fill="var(--lichen)" stroke="var(--lichen)" stroke-width="1.6" stroke-linejoin="round"/></g></svg>Varde</a>
+    <nav aria-label="Main">
+      <a href="manual.html" aria-current="page">Manual</a>
+      <a href="releases.html">Release notes</a>
+      <a href="https://github.com/ebazine/varde">Source code</a>
+      <a href="https://github.com/ebazine/varde/releases/download/v1.5.0/Varde-Setup-1.5.0.exe">Download</a>
+    </nav>
+  </header>
+
+  <div class="doc">
+    <nav class="toc" aria-label="Chapters">
+      <ol>
+        <li><a href="#introduction">What Varde is</a></li>
+        <li><a href="#install">Installing</a></li>
+        <li><a href="#first-start">The shared database</a></li>
+        <li><a href="#team">People, roles and the team</a></li>
+        <li><a href="#lists">Sanctions lists</a></li>
+        <li><a href="#parties">Populations and parties</a></li>
+        <li><a href="#importing">Adding parties in bulk</a></li>
+        <li><a href="#links">Linking people and companies</a></li>
+        <li><a href="#screening">Screening</a></li>
+        <li><a href="#check">Checking a name</a></li>
+        <li><a href="#review">Deciding possible matches</a></li>
+        <li><a href="#relations">Relationship assessment</a></li>
+        <li><a href="#export">Exporting the network</a></li>
+        <li><a href="#reports">Reports</a></li>
+        <li><a href="#matching">Matching settings</a></li>
+        <li><a href="#privacy">Data protection</a></li>
+        <li><a href="#audit">Audit trail and backups</a></li>
+        <li><a href="#training">Training workspace</a></li>
+        <li><a href="#updates">Updating Varde</a></li>
+        <li><a href="#troubleshooting">Troubleshooting</a></li>
+      </ol>
+      <a class="dl" href="Varde-manual-1.5.0.pdf">Download this manual as PDF</a>
+    </nav>
+
+    <main class="doc-body" id="main">
+      <header>
+        <h1>Varde manual</h1>
+        <p>Version 1.5.0. How to set Varde up for a team, keep the lists current, bring in the people and organisations you work with, and decide possible matches in a way your donors and auditors can follow.</p>
+      </header>
+
+      <section class="chapter" id="introduction">
+        <h2>What Varde is</h2>
+        <p>Varde is a Windows program for screening the parties an organisation works with – suppliers, staff, consultants, implementing partners, grantees and their key people – against sanctions and debarment lists. It was written for civil society organisations that are asked by donors to show that no money reaches sanctioned people or debarred companies, but that have no compliance department.</p>
+        <p>Varde runs on ordinary computers. The team shares one database file in a network folder; there is no server to run and nothing is sent to a cloud service. The lists are downloaded from the bodies that publish them.</p>
+        <h3>The work, in short</h3>
+        <ol class="steps">
+          <li>The sanctions lists are loaded and kept up to date.</li>
+          <li>The parties you work with are added to <b>populations</b> – for example <i>Vendors</i>, <i>Consultants</i> or <i>Implementing partners</i> – each with a purpose and a retention period.</li>
+          <li>Varde <b>screens</b> them: every name is compared with every list entry, also across alphabets and spellings. A score at or above the alert threshold raises an <b>alert</b>, a possible match.</li>
+          <li>Two officers <b>decide</b> each alert: one proposes <i>true match</i> or <i>false positive</i> with a reason and evidence, the other approves.</li>
+          <li><b>Reports</b> and the <b>audit trail</b> show what was checked, against which list version, and who decided what.</li>
+        </ol>
+        <p>Varde also looks past names: it records who owns, controls or works through which company and applies the ownership-and-control rules used by the EU, the UK and the US.</p>
+        <div class="note"><p>Varde supports your due diligence; it does not replace legal advice. A confirmed match should be handled according to your organisation's procedures and your donor's requirements.</p></div>
+      </section>
+
+      <section class="chapter" id="install">
+        <h2>Installing</h2>
+        <h3>What you need</h3>
+        <ul>
+          <li>Windows 10 or 11, 64-bit, with about 400 MB of free disk space.</li>
+          <li>For a team: a network folder (a Windows file share on a server or NAS) that only the screening team can open.</li>
+          <li>Internet access to download lists and updates. Varde works offline between downloads.</li>
+        </ul>
+        <h3>Installing</h3>
+        <ol class="steps">
+          <li>Download <a href="https://github.com/ebazine/varde/releases/download/v1.5.0/Varde-Setup-1.5.0.exe">Varde-Setup-1.5.0.exe</a> (118 MB).</li>
+          <li>Run it. Varde installs for your own Windows account under <code>%LOCALAPPDATA%\Programs\Varde</code> and needs no administrator rights.</li>
+          <li>Read and accept the licence (EUPL-1.2), keep or change the folder, and wait while the files are copied – the installer explains what Varde does meanwhile.</li>
+          <li>On the last page, leave <b>Start Varde now</b> ticked.</li>
+        </ol>
+        <h3>When Windows warns about the publisher</h3>
+        <p>The installer is not yet signed with a code-signing certificate, so Windows SmartScreen may show <i>Windows protected your PC</i>. Choose <b>More info</b>, check that the file is <code>Varde-Setup-1.5.0.exe</code>, then <b>Run anyway</b>. To avoid the warning on every computer:</p>
+        <ul>
+          <li>Right-click the file, choose <b>Properties</b>, tick <b>Unblock</b> and choose <b>OK</b> before running it; or</li>
+          <li>Put the installer in your network folder and run it from there – files copied from a share are not marked as downloaded; or</li>
+          <li>Ask your IT department to allow it.</li>
+        </ul>
+        <p>To check that the file is the one published, run <code>Get-FileHash .\Varde-Setup-1.5.0.exe -Algorithm SHA256</code> in PowerShell and compare the result with the fingerprint on the <a href="./#verify">download page</a>.</p>
+        <h3>For IT departments</h3>
+        <p><code>Varde-Setup-1.5.0.exe /S</code> installs silently. <code>/S /update</code> updates an existing installation silently and starts Varde again afterwards. An earlier installation called <i>Sanctions Screener</i> is replaced automatically; its database and settings are kept.</p>
+        <h3>Uninstalling</h3>
+        <p>Use <b>Settings → Apps</b> in Windows, or the uninstaller in the Start menu folder. The database is never in the program folder, so uninstalling does not delete it.</p>
+      </section>
+
+      <section class="chapter" id="first-start">
+        <h2>The shared database</h2>
+        <p>The first time Varde starts, it asks for a database. A team works in one database; every person runs Varde on their own computer and opens the same file.</p>
+        <dl class="terms">
+          <dt>Create a new shared database</dt>
+          <dd>Choose a network folder and the name of your organisation. Varde creates <code>varde.db</code> there, and you become its first administrator.</dd>
+          <dt>Connect to an existing database</dt>
+          <dd>A colleague has already set it up: choose the <code>varde.db</code> file (or <code>sanctions-screener.db</code> from earlier versions). If you are new to the team, Varde asks an administrator or manager to give you a role.</dd>
+          <dt>Practise in the training workspace first</dt>
+          <dd>Opens a separate workspace with fictional parties and lists on this computer only. See <a href="#training">Training workspace</a>.</dd>
+        </dl>
+        <h3>Where to put the database</h3>
+        <ul>
+          <li>Use a normal Windows file share on a server or NAS that is always on. Give access to the screening team only.</li>
+          <li>Do not use a folder that OneDrive, SharePoint, Dropbox or Google Drive synchronises: syncing can damage a database that several people use.</li>
+          <li>Colleagues working from home or in the field should connect through the organisation's VPN.</li>
+          <li>Next to the database Varde keeps a <code>Varde-files</code> folder with evidence attachments and PDF reports. Give the team access to it as well.</li>
+        </ul>
+        <div class="note"><p><b>Same version on every computer.</b> Some versions upgrade the database (version 1.5 upgrades it to schema 4). After the first person opens it with the new version, older versions cannot open it. Update everyone at the same time – see <a href="#updates">Updating Varde</a>.</p></div>
+      </section>
+
+      <section class="chapter" id="team">
+        <h2>People, roles and the team</h2>
+        <p>Varde knows who you are from your Windows sign-in; there are no separate passwords. What you can do depends on your roles.</p>
+        <table>
+          <thead><tr><th>Role</th><th>Can</th></tr></thead>
+          <tbody>
+            <tr><td>Administrator</td><td>Everything, including advanced and matching settings, branding, list sources and update settings, and appointing managers, administrators and the data protection officer.</td></tr>
+            <tr><td>Manager</td><td>Give out cases and name checks with due dates, spread unassigned work evenly, grant and delegate the screener, reviewer, auditor and viewer roles, answer escalations, sign off confirmed matches, export networks.</td></tr>
+            <tr><td>Screener</td><td>Add and import parties, record links between them, run screening, check names, propose decisions, escalate a case, export networks.</td></tr>
+            <tr><td>Reviewer</td><td>Approve or reject proposed decisions – never their own – and export networks.</td></tr>
+            <tr><td>Data protection officer</td><td>Retention, erasure and access requests.</td></tr>
+            <tr><td>Auditor, viewer</td><td>Read the records; auditors also read the audit trail and the team's workload.</td></tr>
+          </tbody>
+        </table>
+        <p>A person can hold several roles. Nobody can give a role to themselves.</p>
+        <h3>The Team page</h3>
+        <p><b>Team</b> shows each person's open, overdue and finished work, the work nobody owns, access requests, and all roles and delegations. From here a manager can:</p>
+        <ul>
+          <li><b>Assign</b> cases and name checks to one person, with a due date, or <b>Distribute</b> unassigned work evenly over the screeners.</li>
+          <li><b>Change roles</b> of a colleague, and approve requests from new colleagues.</li>
+          <li><b>Delegate authority</b> for up to 90 days – for example an acting reviewer while a colleague is on leave. A delegation ends by itself and can be withdrawn earlier.</li>
+        </ul>
+        <p>Every change is recorded in the audit trail.</p>
+      </section>
+
+      <section class="chapter" id="lists">
+        <h2>Sanctions lists</h2>
+        <p>The <b>Sanctions lists</b> page shows each list, its current version and when it was last updated.</p>
+        <table>
+          <thead><tr><th>List</th><th>Published by</th></tr></thead>
+          <tbody>
+            <tr><td>UN Security Council Consolidated List</td><td>United Nations</td></tr>
+            <tr><td>EU Consolidated Financial Sanctions List</td><td>European Union</td></tr>
+            <tr><td>UK Sanctions List</td><td>UK Foreign, Commonwealth and Development Office</td></tr>
+            <tr><td>OFAC Specially Designated Nationals (SDN) and Consolidated (non-SDN) lists</td><td>US Treasury</td></tr>
+            <tr><td>Australian Consolidated List</td><td>Australian Department of Foreign Affairs and Trade</td></tr>
+            <tr><td>Canadian Consolidated Autonomous Sanctions List</td><td>Global Affairs Canada</td></tr>
+            <tr><td>World Bank debarred and cross-debarred firms and individuals</td><td>World Bank Group</td></tr>
+            <tr><td>OpenSanctions consolidated and debarment lists (off by default; check their licence)</td><td>OpenSanctions</td></tr>
+          </tbody>
+        </table>
+        <h3>Keeping lists current</h3>
+        <ul>
+          <li><b>Update all</b> downloads every enabled list. With <b>Settings → General → Download new list versions automatically</b> on, Varde does this by itself at the interval you set.</li>
+          <li>Every version is kept, with the file's SHA-256 fingerprint, so any screening can be traced to the exact list content it used. <b>Versions and changes</b> shows what was added, changed and removed.</li>
+          <li>With <b>Screen everyone against new and changed list entries as soon as a list changes</b> on, a newly listed vendor is found within a day instead of at the next full run.</li>
+          <li>A list older than the number of days you set (7 by default) is marked as out of date on the Overview.</li>
+        </ul>
+        <h3>When a download is blocked</h3>
+        <p>Some office networks block downloads from government websites. Then choose <b>Publisher's page</b>, download the file in your browser, and use <b>Import file</b>. Varde reads every Excel version (.xlsx, .xls, .xlsb), OpenDocument, CSV and XML, recognises the format from the content and shows each step – reading, parsing, applying – with counts. It warns when the newest entry in a file is more than 120 days old, which usually means an outdated copy.</p>
+        <h3>Your own lists</h3>
+        <p><b>Create own list</b> makes an exclusion list of your own – for example suppliers your organisation has barred, or a donor's list. Add entries by hand, or import them from Excel, CSV, JSON or rows pasted from Excel (<b>Excel template</b> gives a ready-made sheet). Own lists are screened like the official ones and can be exported.</p>
+      </section>
+
+      <section class="chapter" id="parties">
+        <h2>Populations and parties</h2>
+        <p>On <b>Screened parties</b>, parties are grouped in <b>populations</b>. A population records why the data is processed (its purpose and lawful basis) and how long it is kept after the relationship ends. Create one with <b>New population</b>.</p>
+        <h3>Adding a party by hand</h3>
+        <p><b>Add party</b> opens a form for an organisation or an individual. The more you fill in, the better Varde can tell namesakes apart:</p>
+        <ul>
+          <li>For individuals: date of birth (a full date or a year), nationality, country of residence and passport or national ID.</li>
+          <li>For organisations: country of registration and registration or tax number.</li>
+          <li>Other names and spellings, separated by semicolons.</li>
+          <li>For an individual, the company they work for or through (see <a href="#links">Linking people and companies</a>).</li>
+        </ul>
+        <h3>The party panel</h3>
+        <p>Selecting a party opens a panel with its details, screening result, alerts, history and its <b>linked companies and people</b>. From the panel you can edit the party, screen it at once, print a screening certificate, and link it to a company or person.</p>
+        <p>When a relationship ends, set its end date: the party becomes inactive, is no longer screened, and is erased when the population's retention period has passed (see <a href="#privacy">Data protection</a>).</p>
+      </section>
+
+      <section class="chapter" id="importing">
+        <h2>Adding parties in bulk</h2>
+        <p><b>Import or paste…</b> on the Screened parties page offers three ways in. Nothing is saved until you have checked it.</p>
+        <dl class="terms">
+          <dt>Spreadsheet or CSV</dt>
+          <dd>Any Excel version (.xlsx, .xlsm, .xls, .xlsb), OpenDocument (.ods), Excel 2003 XML, HTML tables saved as .xls, and CSV or text files with any separator and encoding.</dd>
+          <dt>PDF, Word or e-mail</dt>
+          <dd>.pdf, .docx, .eml, .txt, .html and .md. A table – a supplier register, a staff list – is read like a spreadsheet, also when cells wrap over several lines or the table continues over several pages. In running text such as minutes, letters and e-mails, Varde finds organisations by their legal form (Ltd, SARL, LLC…) and people by titles and roles, with dates of birth, countries and ID numbers written next to them. Scanned PDFs contain no text and need text recognition (OCR) first; save .doc files as .docx and Outlook .msg files as .eml.</dd>
+          <dt>Paste text</dt>
+          <dd>Rows copied from Excel, a list with one name per line, or a whole e-mail.</dd>
+        </dl>
+        <figure class="shot"><img src="assets/img/paste.webp" width="1440" height="900" alt="Review of names found in pasted minutes: name, type, country, date of birth, ID, linked company and the line each was found in." loading="lazy"></figure>
+        <h3>The steps</h3>
+        <ol class="steps">
+          <li><b>Review names</b> (documents and pasted text): tick what is a real party, correct the type, country, date of birth and ID, and see the line each name came from, with a confidence mark. Add any row Varde missed.</li>
+          <li><b>Match columns</b>: Varde suggests which column holds the name, date of birth, country and so on; change anything it got wrong. Choose whether dates are written day first.</li>
+          <li><b>Check quality</b>: every row is checked for missing names, unreadable dates, unknown countries, duplicates within the file and parties already in the population. Rows with errors are not imported; you choose whether rows with warnings are. Existing parties can be updated rather than added again.</li>
+          <li><b>Done</b>: the summary says how many parties were added and updated, and how many links were recorded.</li>
+        </ol>
+        <p>The import itself – who, when, which file and its fingerprint – is recorded in the audit trail.</p>
+      </section>
+
+      <section class="chapter" id="links">
+        <h2>Linking people and companies</h2>
+        <p>A consultant usually works through a company; a vendor has owners and directors. Recording these links lets Varde see who really receives your money.</p>
+        <h3>From a party</h3>
+        <p>In the party panel, choose <b>Link company or person</b>.</p>
+        <figure class="shot"><img src="assets/img/link.webp" width="1440" height="900" alt="The Link company or person dialog: a consultant linked as consultant or contractor through a new company, with role, start date and source." loading="lazy"></figure>
+        <ol class="steps">
+          <li><b>How are they linked?</b> Choose a phrase from this party's side, for example <i>Grace Mukamana – consultant / contractor through …</i> or <i>Kivu Ventures Ltd – owned by …</i>.</li>
+          <li>Choose the other party: <b>A party in Varde</b> (search by name), <b>Add a new party</b> (it is added to <i>Linked companies and people</i> or a population you choose, and can be screened at once), or <b>Name only</b> (checked against the lists whenever relations are assessed, but without details of its own).</li>
+          <li>Add what you know: ownership share, role or title, the period (a year, a month or a date) and where the information comes from – a contract, a CV, a company register extract.</li>
+          <li>The sentence at the bottom shows the link as it will be read. Save.</li>
+        </ol>
+        <p>Links are shown from each party's side: the consultant's panel reads <i>Consultant / contractor through Imena Consulting Ltd · Lead consultant · since 2024-03</i>, the company's panel <i>Provides consultant / contractor Grace Mukamana</i>. The pencil changes a link's details; the bin removes it.</p>
+        <h3>Link types</h3>
+        <table>
+          <tbody>
+            <tr><th>Work</th><td>Employee of; consultant / contractor through; agent or representative of; subcontractor of</td></tr>
+            <tr><th>Ownership</th><td>Owner or shareholder of; beneficial owner of; parent company of; sole proprietor of; partner in</td></tr>
+            <tr><th>Control</th><td>Director or board member of; manager or controller of; authorised signatory of</td></tr>
+            <tr><th>Family and associates</th><td>Family member of; close associate of</td></tr>
+            <tr><th>Other</th><td>Shares address with; related to</td></tr>
+          </tbody>
+        </table>
+        <h3>Other ways to link</h3>
+        <ul>
+          <li><b>When adding an individual</b>, the party form asks for the company they work for or through. Pick an existing company or type a new one.</li>
+          <li><b>In imports</b>, a column called <i>Company</i>, <i>Employer</i>, <i>Consulting firm</i>, <i>Director</i> or <i>Owner</i> links each row. The type of link is read from a <i>Relation</i> column, else from the column name (<i>Director</i>), else from the person's role (<i>Associate consultant</i>), else from the default you choose in the import. Companies already in Varde are recognised by registration number or name; new ones are added once, under <i>Linked companies and people</i> unless you choose another population. Every link is listed in the quality check before anything is saved.</li>
+          <li><b>In pasted text and documents</b>, a person named right next to a company – <i>consultant Samuel Mugisha of Bright Path Builders Ltd</i>, <i>Grace Mukamana (Imena Consulting Ltd)</i> – gets that company in the <i>Linked company</i> column of the review. Change or clear it as needed.</li>
+          <li><b>Relations → Import relations</b> reads a file with one link per row: the party, the link type in plain words, the related party (in Varde or not), and optionally ownership share, role, period and source.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="screening">
+        <h2>Screening</h2>
+        <p><b>Screen parties now</b> on the Overview, or <b>Screen now</b> on a population, compares every active party with every entry of every enabled list. Each run records who started it, the threshold, the engine version, all matching settings and the exact version of each list – enough to reproduce or defend the result later.</p>
+        <h3>How names are compared</h3>
+        <p>Names are transliterated to Latin script and split into parts; titles and common company words count less. Name parts are paired regardless of their order and scored with Jaro-Winkler similarity and Damerau-Levenshtein edit distance, with a bonus for parts that sound alike (Double Metaphone). The name score is then raised or lowered by date of birth, nationality or country, identifier numbers, type and gender. A score at or above the alert threshold (82 by default) raises an alert.</p>
+        <h3>Scheduled screening</h3>
+        <p>On <b>Screening runs → Schedules</b>, set up a regular screening, for example monthly. To run schedules and list updates while Varde is closed, register the Windows scheduled task there (06:30 by default). With <b>Keep running in the system tray when the window is closed</b> on, Varde also runs them while you work in other programs.</p>
+        <p>The <b>Screening runs</b> page lists every run – manual, scheduled, after a list change, and quick checks – with its results.</p>
+      </section>
+
+      <section class="chapter" id="check">
+        <h2>Checking a name</h2>
+        <p><b>Check a name</b> – or the search box at the top of every page – checks one name before you sign a contract, make a payment or hire someone.</p>
+        <figure class="shot"><img src="assets/img/check.webp" width="1440" height="900" alt="Check a name with results from the sanctions lists and from the organisation's own records." loading="lazy"></figure>
+        <ul>
+          <li>Give the type, date or year of birth, country and ID number if you know them; they separate namesakes.</li>
+          <li><b>Search in</b>: all lists, official lists only, your own lists only, or none – and, separately, your own records (all populations or chosen ones). The choice is remembered on this computer.</li>
+          <li>Each result shows how the names compare part by part and what raised or lowered the score.</li>
+          <li><b>Save as PDF record</b> keeps a dated record of the check; <b>Add to our records…</b> adds the party you checked to a population.</li>
+        </ul>
+        <p>Every check is logged. Possible matches from a check go to the review queue like any other alert.</p>
+      </section>
+
+      <section class="chapter" id="review">
+        <h2>Deciding possible matches</h2>
+        <p>The <b>Review queue</b> holds everything waiting for a decision – from screenings, list changes, relationship checks and name checks – sorted by urgency. Move through it with <kbd>J</kbd> and <kbd>K</kbd> or the arrow keys. <b>All alerts</b> is the register of every alert and its decision.</p>
+        <figure class="shot"><img src="assets/img/review.webp" width="1440" height="900" alt="The review queue with a party and a list entry compared side by side and the decision bar." loading="lazy"></figure>
+        <h3>Four eyes</h3>
+        <ol class="steps">
+          <li>The screener compares the party with the list entry – names, dates of birth, nationality, identifiers, addresses – and attaches evidence if useful.</li>
+          <li>The screener proposes <b>True match</b> or <b>False positive</b> with a reason, or marks the case <b>More information needed</b>.</li>
+          <li>A reviewer – never the person who proposed – approves or rejects the proposal.</li>
+          <li>If the administrator has switched on <b>A manager signs off confirmed matches</b>, a true match then waits for a manager who neither proposed nor approved it.</li>
+        </ol>
+        <h3>Escalating</h3>
+        <p>A screener or reviewer who needs a decision from management chooses <b>Escalate</b> and writes a note. The manager's answer is recorded in the case, which then returns to the queue.</p>
+        <h3>False positives later</h3>
+        <p>A cleared false positive is not raised again for the same list entry unless the party's details or the list entry change. You can have them checked again after a number of months (Settings → General).</p>
+        <h3>The case report</h3>
+        <p><b>Case report</b> prints the whole case: both records side by side, the score and how it was reached, the decision trail with names and dates, evidence and comments.</p>
+      </section>
+
+      <section class="chapter" id="relations">
+        <h2>Relationship assessment</h2>
+        <p>On <b>Relations</b>, choose a party to see its network as a graph, and <b>Assess relations</b> to apply the rules below to everyone. Findings go to the review queue.</p>
+        <figure class="shot"><img src="assets/img/relations.webp" width="1440" height="900" alt="A company's network: owners, their possible matches on lists, and the findings of the relationship assessment." loading="lazy"></figure>
+        <dl class="terms">
+          <dt>Ownership (the 50 % rule)</dt>
+          <dd>An organisation owned 50 % or more – directly or indirectly, and added up – by listed persons is treated as listed itself, as under EU, UK and US rules. Significant minority holdings are reported for information.</dd>
+          <dt>Control</dt>
+          <dd>A director, beneficial owner, manager, signatory or agent with a match is flagged on the organisation they control.</dd>
+          <dt>Work links</dt>
+          <dd>A consultant, employee, agent or subcontractor working through a company that is listed, owned by listed parties or a possible match is flagged: payments through that link could reach a listed party. A company that engages a listed person is flagged too.</dd>
+          <dt>Family and associates</dt>
+          <dd>Reported for information, as a reason for enhanced due diligence.</dd>
+          <dt>Names only</dt>
+          <dd>Related parties that are not in Varde are checked against the lists by name.</dd>
+        </dl>
+        <p>A link whose end date has passed no longer counts towards ownership, and its other findings are reported one level lower. Each rule can be adjusted or switched off by an administrator under <b>Settings → Matching → Relationship rules</b>. <b>Report</b> prints the assessment.</p>
+      </section>
+
+      <section class="chapter" id="export">
+        <h2>Exporting the network</h2>
+        <p><b>Relations → Export network</b> writes the network to a file for further assessment and investigation in other tools.</p>
+        <figure class="shot"><img src="assets/img/export.webp" width="1440" height="900" alt="The Export network dialog with scope, contents, details and the eight formats." loading="lazy"></figure>
+        <ul>
+          <li><b>What</b>: one party's network (direct links, or up to four steps out), a population with its links, or everyone linked or matched.</li>
+          <li><b>Include</b>: possible and confirmed list matches (with the names linked on those list entries), and names linked but not in Varde.</li>
+          <li><b>Details</b>: names, types, countries and roles – or also dates of birth, ID numbers and addresses.</li>
+        </ul>
+        <table>
+          <thead><tr><th>Format</th><th>Open it in</th></tr></thead>
+          <tbody>
+            <tr><td>Maltego graph (.mtgx)</td><td>Maltego: <i>File → Open</i>. People become Person entities, companies Company entities, other names Phrase entities; Varde's details are entity properties and links keep their labels.</td></tr>
+            <tr><td>GraphML (.graphml)</td><td>yEd, Gephi, Cytoscape, NetworkX, Neo4j (<code>apoc.import.graphml</code>)</td></tr>
+            <tr><td>GEXF (.gexf)</td><td>Gephi, coloured by screening status and shaped by type</td></tr>
+            <tr><td>PG property graph (.pg) and PG-JSON</td><td>The Property Graph Exchange Format: convert to other graph formats and databases with <code>pgraphs</code></td></tr>
+            <tr><td>Neo4j Cypher (.cypher)</td><td>Neo4j Browser or <code>cypher-shell</code></td></tr>
+            <tr><td>Excel – entities and links (.xlsx)</td><td>i2 Analyst's Notebook, Linkurious, Maltego's <i>Import graph from table</i>, or Excel itself</td></tr>
+            <tr><td>CSV – nodes and edges (.zip)</td><td>Gephi spreadsheet import, Neo4j <code>LOAD CSV</code> and other tools</td></tr>
+          </tbody>
+        </table>
+        <div class="note"><p>An export contains personal data and leaves Varde's access control. It is recorded in the audit trail – who, when, what, and the file's fingerprint. Store the file securely and delete it when the assessment is finished.</p></div>
+      </section>
+
+      <section class="chapter" id="reports">
+        <h2>Reports</h2>
+        <p>PDF reports are saved in the shared reports folder and registered with a SHA-256 fingerprint. <b>Reports → Verify a PDF</b> tells whether a PDF someone shows you is exactly the one Varde produced, and when and by whom.</p>
+        <table>
+          <thead><tr><th>Report</th><th>From</th></tr></thead>
+          <tbody>
+            <tr><td>Screening certificate for one party</td><td>The party panel</td></tr>
+            <tr><td>Name check record</td><td>Check a name</td></tr>
+            <tr><td>Alert case report</td><td>An alert</td></tr>
+            <tr><td>Screening run report</td><td>Screening runs</td></tr>
+            <tr><td>Relationship assessment</td><td>Relations</td></tr>
+            <tr><td>Alert register, list change report, audit trail extract</td><td>Reports</td></tr>
+            <tr><td>Record of processing activities, data subject access report</td><td>Data protection</td></tr>
+          </tbody>
+        </table>
+        <p>Reports that rest on name matching end with a two-line note on the method used and whether the matching settings were the recommended ones, with the engine version, the settings fingerprint, the alert threshold and any changed values.</p>
+        <p><b>Settings → Branding</b> puts your letterhead on every report: organisation name, unit, address, contact, logo and its position, the colour of headings, footer text, a classification label and the paper size. Most tables can also be exported to Excel.</p>
+      </section>
+
+      <section class="chapter" id="matching">
+        <h2>Matching settings</h2>
+        <p>Varde's recommended settings suit most organisations. An administrator can change them under <b>Settings → Matching</b>: the alert threshold, the methods used to compare names, the weight of name parts, how much date of birth, country and identifiers count, how candidates are found, and the relationship rules.</p>
+        <ul>
+          <li>Each value shows the risk of changing it – some changes can make Varde miss real matches.</li>
+          <li><b>Test changes</b> shows, before saving, which current alerts would appear or disappear.</li>
+          <li>Saving asks for a reason; the old and new values go to the audit trail. <b>Restore recommended</b> undoes everything.</li>
+          <li><b>Settings → Name matching tester</b> compares any two names and explains the score.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="privacy">
+        <h2>Data protection</h2>
+        <p>Screening processes personal data, so Varde builds in the GDPR's main duties. Each population records the purpose of the processing, its lawful basis and how long data is kept after the relationship ends.</p>
+        <ul>
+          <li><b>Data protection</b> lists parties past their retention period, and those due in the next 90 days. The data protection officer erases them after checking that no legal hold applies – for example a confirmed match.</li>
+          <li><b>Find all data about a person</b> collects everything held about someone. <b>Create access report (Art. 15)</b> answers an access request; <b>Erase selected (Art. 17)</b> erases. Requests are logged; they must normally be answered within one month.</li>
+          <li><b>Record of processing</b> prints the record of processing activities for your populations.</li>
+          <li>The audit trail never stores names or personal details, so it survives erasure intact.</li>
+        </ul>
+        <div class="note"><p>Public bodies may also have archiving duties. Agree the retention periods per population with records management and the data protection officer.</p></div>
+      </section>
+
+      <section class="chapter" id="audit">
+        <h2>Audit trail and backups</h2>
+        <h3>Audit trail</h3>
+        <p><b>Audit trail</b> lists every action, by whom and from which computer. Entries are chained with SHA-256 hashes: changing or deleting any entry breaks the chain, and <b>Verify integrity</b> shows where.</p>
+        <h3>Backups</h3>
+        <p>Under <b>Settings → Backup</b>, choose a backup folder and a passphrase of at least 12 characters, then <b>Back up now</b>. Backups are encrypted (<code>.ssbk</code> files). Keep the passphrase in the team's password safe; a lost passphrase cannot be recovered.</p>
+        <p>To restore, choose <b>Choose backup…</b> under Settings → Backup: Varde decrypts it to a database file next to the backup. Connect to that file from the start screen to inspect or use it.</p>
+        <p>Back up the database folder with your organisation's normal backups as well.</p>
+      </section>
+
+      <section class="chapter" id="training">
+        <h2>Training workspace</h2>
+        <p>The training workspace is a separate database on your own computer with fictional parties and a fictional sanctions list. Open it from the start screen, or with <b>Training workspace</b> at the bottom of the menu.</p>
+        <ul>
+          <li><b>Training exercises</b> walk through the work step by step: screen all parties, decide every possible match, approve as the second officer, find the company owned by listed persons, check a name and record the outcome, issue a screening certificate, add a party to your own exclusion list and test a change to the matching settings. Progress is read from what you do; there is nothing to submit.</li>
+          <li>You can act as the screener and as a fictional second officer, so you can practise four-eyes decisions alone. Model answers explain each case.</li>
+          <li>Reports from the training workspace are marked as training. <b>Start again</b> resets it.</li>
+        </ul>
+      </section>
+
+      <section class="chapter" id="updates">
+        <h2>Updating Varde</h2>
+        <p>Varde looks for a new version once a day and shows <b>Varde x.y is available</b> at the bottom of the menu when there is one. You can also check under <b>About Varde</b> or <b>Settings → General → Varde updates</b>.</p>
+        <ol class="steps">
+          <li>Open the message to read what is new.</li>
+          <li>Choose <b>Download update</b>. Varde downloads the installer from Varde's releases on GitHub and checks it against the SHA-256 fingerprint published with the update; a file that does not match is deleted, never run.</li>
+          <li>Choose <b>Install and restart</b>. Varde closes, the installer updates it – skipping the welcome, licence and folder pages – and offers to start Varde again. Your database and settings are kept; no administrator rights are needed.</li>
+        </ol>
+        <p><b>Skip this version</b> stops the reminder for that version; <b>Later</b> keeps it.</p>
+        <h3>Updates that upgrade the database</h3>
+        <p>When an update upgrades the shared database, Varde says so before you download it. After the first person opens the database with the new version, colleagues on older versions can no longer open it – Varde then shows <i>Your team's database needs a newer version</i> with an update button. Agree a moment with the team, make a backup first, and update everyone together. Managers and auditors see who runs which version under <b>Settings → General → Varde updates</b>.</p>
+        <h3>For administrators</h3>
+        <p>Administrators can switch automatic update checks off for the whole team, or point Varde to another update feed (https only) – for example when IT publishes Varde from its own server. IT can also install updates silently with <code>Varde-Setup-x.y.z.exe /S /update</code>.</p>
+      </section>
+
+      <section class="chapter" id="troubleshooting">
+        <h2>Troubleshooting</h2>
+        <dl class="terms">
+          <dt>Windows protected your PC</dt>
+          <dd>The installer is not yet code-signed. Choose <b>More info → Run anyway</b>, or unblock the file first – see <a href="#install">Installing</a>.</dd>
+          <dt>"This database was created by a newer version of Varde"</dt>
+          <dd>A colleague has upgraded the shared database. Update Varde from the start screen, or download the newest version from the website.</dd>
+          <dt>A list cannot be downloaded</dt>
+          <dd>The network or a proxy blocks the publisher's website. Choose <b>Publisher's page</b>, download the file in a browser and use <b>Import file</b>.</dd>
+          <dt>An imported list has fewer entries than expected, or a warning about its date</dt>
+          <dd>The file is probably an old copy. Download the current file from the publisher's page.</dd>
+          <dt>No names are found in a PDF</dt>
+          <dd>The PDF is a scan without a text layer. Run text recognition (OCR) on it first, or type or paste the names.</dd>
+          <dt>Varde cannot open the database on the network folder</dt>
+          <dd>Check that the share is reachable (and the VPN connected), and that you have read and write access to the folder, not only to the file.</dd>
+          <dt>The update check fails</dt>
+          <dd>Varde needs to reach <code>ebazine.github.io</code> and <code>github.com</code>. Ask IT to allow them, or download new versions from this website.</dd>
+          <dt>Something else</dt>
+          <dd>Report it on <a href="https://github.com/ebazine/varde/issues">GitHub</a>. Please do not include personal data from your database.</dd>
+        </dl>
+      </section>
+    </main>
+  </div>
+</div>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Varde 1.5.0 manual. Made in Kigali by Elies Bazine and contributors. EUPL-1.2.</p>
+    <nav aria-label="Footer"><a href="./">Download</a><a href="releases.html">Release notes</a><a href="https://github.com/ebazine/varde">Source code</a></nav>
+  </div>
+</footer>
+<script>
+// highlight the chapter being read in the table of contents
+const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+const seen = new IntersectionObserver((entries) => {
+  for (const e of entries) if (e.isIntersecting) links.forEach((a) => a.classList.toggle('on', a.getAttribute('href') === `#${e.target.id}`));
+}, { rootMargin: '-20% 0px -70% 0px' });
+document.querySelectorAll('.chapter').forEach((c) => seen.observe(c));
+</script>
+</body>
+</html>

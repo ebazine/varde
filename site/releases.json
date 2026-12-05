@@ -1,0 +1,74 @@
+[
+  {
+    "version": "1.5.0",
+    "released": "2026-12-05",
+    "schema": 4,
+    "summary": [
+      "Link consultants and staff to the companies they work for or through, and vendors to their owners and directors.",
+      "Companies are linked from spreadsheet columns, documents and pasted text too.",
+      "The relationship assessment flags anyone working through a listed company.",
+      "Export networks to Maltego, GraphML, GEXF, PG, Neo4j Cypher, Excel and CSV.",
+      "Every report states the matching method and settings used.",
+      "Varde now checks for, downloads and installs its own updates.",
+      "Upgrades the shared database (schema 4): update every computer at the same time."
+    ],
+    "sections": [
+      { "title": "People linked to companies", "items": [
+        "Link a consultant to the firm they work through, a staff member to an employer, and a vendor or partner to its owners, directors, signatories, staff and consultants. New link types: consultant or contractor through, agent or representative, subcontractor, sole proprietor and partner.",
+        "Each link can carry a role or title, a period, an ownership share and the source of the information, and is shown from each party's side.",
+        "Link to a party in Varde, add the company as a new party (screened straight away, under \"Linked companies and people\"), or record a name only. The party form asks for an individual's company.",
+        "Imports: a Company, Employer, Consulting firm, Director or Owner column links each row; existing companies are matched by registration number or name.",
+        "Pasted text and documents: a person named next to a company is suggested as linked to it.",
+        "The relationship assessment flags anyone working through a listed company or one with a possible match, and a company that engages a listed person. Links that have ended count one level lower."
+      ] },
+      { "title": "Network exports", "items": [
+        "Relations → Export network: a party's network (one to four steps), a population, or everyone linked or matched, with list matches if wanted.",
+        "Formats: Maltego graph (.mtgx), GraphML, GEXF, PG property graph and PG-JSON, Neo4j Cypher, Excel (entities and links) and CSV.",
+        "Dates of birth, ID numbers and addresses only when chosen; every export is recorded in the audit trail with its fingerprint."
+      ] },
+      { "title": "Updates", "items": [
+        "Varde looks for a new version once a day, downloads it from GitHub, checks its SHA-256 fingerprint and installs it in a few clicks – no administrator rights needed.",
+        "It says beforehand when an update upgrades the shared database, and offers the update when a colleague has already upgraded it.",
+        "Administrators can switch automatic checks off or set another update feed; managers see who runs which version."
+      ] },
+      { "title": "Reports", "items": [
+        "Name checks, certificates, run reports and case reports end with a two-line note on the matching method and settings used. Every run records all of its matching settings."
+      ] },
+      { "title": "Upgrading", "items": [
+        "This version upgrades the shared database to schema 4. Install it on every computer in the team at the same time; older versions cannot open the database afterwards."
+      ] }
+    ]
+  },
+  {
+    "version": "1.4.0",
+    "released": "2026-12-05",
+    "schema": 3,
+    "sections": [
+      { "title": "Team and authority", "items": [
+        "New manager role: give out cases with due dates, spread unassigned work evenly, answer escalations and sign off confirmed matches.",
+        "Delegate a role for a period, for example an acting reviewer during leave. Screeners and reviewers can escalate a case to management.",
+        "The Team page shows each person's open, overdue and finished work, access requests and delegations."
+      ] },
+      { "title": "Bringing in parties", "items": [
+        "Any Excel version, OpenDocument, Excel 2003 XML and CSV or text files with any separator and encoding.",
+        "PDF and Word documents and pasted text: tables are read like spreadsheets and names are found in running text, for review before anything is saved."
+      ] },
+      { "title": "Lists and name checks", "items": [
+        "The Australian Consolidated List is read in both of DFAT's layouts; list imports show their progress and warn about old files.",
+        "Check a name against all lists, official or own lists only, and your own records."
+      ] },
+      { "title": "Upgrading", "items": [
+        "Upgrades the shared database to schema 3."
+      ] }
+    ]
+  },
+  {
+    "version": "1.3.0 and earlier",
+    "sections": [
+      { "title": "The first versions", "items": [
+        "Screening against UN, EU, UK, US, Australian, Canadian and World Bank lists, four-eyes review, the 50 % ownership rule, reports with fingerprints, the chained audit trail, data protection routines, own lists, matching settings and the training workspace.",
+        "The program was first called Sanctions Screener; installing Varde replaces it and keeps its database and settings."
+      ] }
+    ]
+  }
+]

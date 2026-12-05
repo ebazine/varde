@@ -1,0 +1,5 @@
+{"response":{"ZPROCSUPP":[
+ {"SUPP_ID":"77001","SUPP_NAME":"Bright Path Construction Ltd (formerly Bright Path Builders)","SUPP_ADDR":"Plot 12, Industrial Area","SUPP_CITY":"Kampala","COUNTRY_NAME":"Uganda","DEBAR_FROM_DATE":"2024-01-15","DEBAR_TO_DATE":"2030-01-14","DEBAR_REASON":"Fraudulent Practice","INELIGIBLY_STATUS":"Debarred"},
+ {"SUPP_ID":"77002","SUPP_NAME":"Expired Example Firm","COUNTRY_NAME":"Kenya","DEBAR_FROM_DATE":"2015-01-01","DEBAR_TO_DATE":"2018-01-01","DEBAR_REASON":"Collusive Practice"},
+ {"SUPP_ID":"77003","SUPP_NAME":"Samuel Okello Mugisha","COUNTRY_NAME":"Uganda","DEBAR_FROM_DATE":"2023-05-01","DEBAR_TO_DATE":"Ongoing","DEBAR_REASON":"Corrupt Practice","INELIGIBLY_STATUS":"Cross-debarred (AfDB)"}
+]}}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varde release notes</title>
+<link rel="icon" href="assets/cairn.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/varde.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="site-head">
+    <a class="mark" href="./" aria-label="Varde, home"><svg class="" viewBox="0 0 64 64" aria-hidden="true"><g transform="translate(0,-3.5)"><polygon points="11,58 12.5,50 30,47.5 52,49.5 53.5,58" fill="var(--slab)" stroke="var(--slab)" stroke-width="1.6" stroke-linejoin="round"/><polygon points="16.5,44.5 18.5,38 36,35.5 48,37.5 47.5,44.5" fill="var(--slab)" stroke="var(--slab)" stroke-width="1.6" stroke-linejoin="round"/><polygon points="19.5,32.5 21.5,26.5 38,24.5 44.5,27 43.5,32.5" fill="var(--slab)" stroke="var(--slab)" stroke-width="1.6" stroke-linejoin="round"/><polygon points="25,21.5 27.5,15 36,13 40.5,16 39.5,21.5" fill="var(--lichen)" stroke="var(--lichen)" stroke-width="1.6" stroke-linejoin="round"/></g></svg>Varde</a>
+    <nav aria-label="Main"><a href="manual.html">Manual</a><a href="releases.html" aria-current="page">Release notes</a><a href="https://github.com/ebazine/varde">Source code</a><a href="https://github.com/ebazine/varde/releases/download/v1.5.0/Varde-Setup-1.5.0.exe">Download</a></nav>
+  </header>
+  <main id="main" style="padding: 24px 0 80px">
+    <h1 style="font-size: clamp(36px, 5vw, 54px); letter-spacing: -0.025em; margin-bottom: 12px">Release notes</h1>
+    <p class="muted" style="max-width: 60ch; font-size: 19px">What changed in each version of Varde. Varde tells you itself when a new version is available.</p>
+    
+  <article class="release" id="v1.5.0">
+    <h2>Varde 1.5.0</h2>
+    <p class="date">Released 5 December 2026 – <a href="https://github.com/ebazine/varde/releases/download/v1.5.0/Varde-Setup-1.5.0.exe">download</a></p>
+    <h3>People linked to companies</h3><ul><li>Link a consultant to the firm they work through, a staff member to an employer, and a vendor or partner to its owners, directors, signatories, staff and consultants. New link types: consultant or contractor through, agent or representative, subcontractor, sole proprietor and partner.</li><li>Each link can carry a role or title, a period, an ownership share and the source of the information, and is shown from each party's side.</li><li>Link to a party in Varde, add the company as a new party (screened straight away, under "Linked companies and people"), or record a name only. The party form asks for an individual's company.</li><li>Imports: a Company, Employer, Consulting firm, Director or Owner column links each row; existing companies are matched by registration number or name.</li><li>Pasted text and documents: a person named next to a company is suggested as linked to it.</li><li>The relationship assessment flags anyone working through a listed company or one with a possible match, and a company that engages a listed person. Links that have ended count one level lower.</li></ul>
+    <h3>Network exports</h3><ul><li>Relations → Export network: a party's network (one to four steps), a population, or everyone linked or matched, with list matches if wanted.</li><li>Formats: Maltego graph (.mtgx), GraphML, GEXF, PG property graph and PG-JSON, Neo4j Cypher, Excel (entities and links) and CSV.</li><li>Dates of birth, ID numbers and addresses only when chosen; every export is recorded in the audit trail with its fingerprint.</li></ul>
+    <h3>Updates</h3><ul><li>Varde looks for a new version once a day, downloads it from GitHub, checks its SHA-256 fingerprint and installs it in a few clicks – no administrator rights needed.</li><li>It says beforehand when an update upgrades the shared database, and offers the update when a colleague has already upgraded it.</li><li>Administrators can switch automatic checks off or set another update feed; managers see who runs which version.</li></ul>
+    <h3>Reports</h3><ul><li>Name checks, certificates, run reports and case reports end with a two-line note on the matching method and settings used. Every run records all of its matching settings.</li></ul>
+    <h3>Upgrading</h3><ul><li>This version upgrades the shared database to schema 4. Install it on every computer in the team at the same time; older versions cannot open the database afterwards.</li></ul>
+  </article>
+
+  <article class="release" id="v1.4.0">
+    <h2>Varde 1.4.0</h2>
+    <p class="date">Released 5 December 2026 – <a href="https://github.com/ebazine/varde/releases/tag/v1.4.0">on GitHub</a></p>
+    <h3>Team and authority</h3><ul><li>New manager role: give out cases with due dates, spread unassigned work evenly, answer escalations and sign off confirmed matches.</li><li>Delegate a role for a period, for example an acting reviewer during leave. Screeners and reviewers can escalate a case to management.</li><li>The Team page shows each person's open, overdue and finished work, access requests and delegations.</li></ul>
+    <h3>Bringing in parties</h3><ul><li>Any Excel version, OpenDocument, Excel 2003 XML and CSV or text files with any separator and encoding.</li><li>PDF and Word documents and pasted text: tables are read like spreadsheets and names are found in running text, for review before anything is saved.</li></ul>
+    <h3>Lists and name checks</h3><ul><li>The Australian Consolidated List is read in both of DFAT's layouts; list imports show their progress and warn about old files.</li><li>Check a name against all lists, official or own lists only, and your own records.</li></ul>
+    <h3>Upgrading</h3><ul><li>Upgrades the shared database to schema 3.</li></ul>
+  </article>
+
+  <article class="release" id="v1.3.0">
+    <h2>Varde 1.3.0 and earlier</h2>
+    <p class="date">&nbsp;</p>
+    <h3>The first versions</h3><ul><li>Screening against UN, EU, UK, US, Australian, Canadian and World Bank lists, four-eyes review, the 50 % ownership rule, reports with fingerprints, the chained audit trail, data protection routines, own lists, matching settings and the training workspace.</li><li>The program was first called Sanctions Screener; installing Varde replaces it and keeps its database and settings.</li></ul>
+  </article>
+  </main>
+</div>
+<footer class="site-foot"><div class="wrap"><p>Made in Kigali by Elies Bazine and contributors. EUPL-1.2.</p></div></footer>
+</body>
+</html>

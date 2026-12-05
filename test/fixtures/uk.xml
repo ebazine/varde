@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Designations xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <DateGenerated>30/11/2026</DateGenerated>
+  <Designation>
+    <LastUpdated>01/10/2026</LastUpdated><DateDesignated>15/03/2022</DateDesignated><UniqueID>RUS9001</UniqueID><OFSIGroupID>99001</OFSIGroupID><UNReferenceNumber/>
+    <Names>
+      <Name><Name1>Viktor</Name1><Name2>Andreyevich</Name2><Name6>KORNILOV</Name6><NameType>Primary Name</NameType></Name>
+      <Name><Name1>Victor</Name1><Name6>KORNILOFF</Name6><NameType>Alias</NameType></Name>
+    </Names>
+    <NonLatinNames><NonLatinName><NameNonLatinScript>Виктор Корнилов</NameNonLatinScript><NonLatinScriptType>Cyrillic</NonLatinScriptType></NonLatinName></NonLatinNames>
+    <RegimeName>Russia</RegimeName><IndividualEntityShip>Individual</IndividualEntityShip><DesignationSource>UK</DesignationSource>
+    <SanctionsImposed>Asset freeze|Travel Ban</SanctionsImposed>
+    <OtherInformation>Fictional test record.</OtherInformation>
+    <Addresses><Address><AddressLine1>Moscow</AddressLine1><AddressCountry>Russia</AddressCountry></Address></Addresses>
+    <IndividualDetails><Individual>
+      <DOBs><DOB>14/03/1961</DOB></DOBs>
+      <Nationalities><Nationality>Russia</Nationality></Nationalities>
+      <PassportDetails><Passport><PassportNumber>7712345678</PassportNumber><PassportAdditionalInformation>Russian</PassportAdditionalInformation></Passport></PassportDetails>
+      <Genders><Gender>Male</Gender></Genders>
+      <BirthDetails><Location><TownOfBirth>Volgograd</TownOfBirth><CountryOfBirth>Russia</CountryOfBirth></Location></BirthDetails>
+    </Individual></IndividualDetails>
+  </Designation>
+  <Designation>
+    <LastUpdated>01/10/2026</LastUpdated><DateDesignated>01/08/2024</DateDesignated><UniqueID>GHR9002</UniqueID>
+    <Names><Name><Name6>GOLDEN HORIZON TRADING FZE</Name6><NameType>Primary Name</NameType></Name>
+    <Name><Name6>GOLDEN HORIZON GENERAL TRADING LLC</Name6><NameType>Primary Name Variation</NameType></Name></Names>
+    <RegimeName>Global Human Rights</RegimeName><IndividualEntityShip>Entity</IndividualEntityShip>
+    <EntityDetails><Entity><BusinessRegistrationNumbers><BusinessRegistrationNumber>FZE-55821</BusinessRegistrationNumber></BusinessRegistrationNumbers><ParentCompanies><ParentCompany>Horizon Holdings Ltd</ParentCompany></ParentCompanies></Entity></EntityDetails>
+    <Addresses><Address><AddressLine1>Jebel Ali Free Zone</AddressLine1><AddressLine2>Dubai</AddressLine2><AddressCountry>United Arab Emirates</AddressCountry></Address></Addresses>
+  </Designation>
+</Designations>

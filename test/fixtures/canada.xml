@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-set>
+<record><Country-Pays>Russia / Russie</Country-Pays><LastName-NomDeFamille>Kornilov</LastName-NomDeFamille><GivenName-Prenom>Viktor Andreyevich</GivenName-Prenom><DateOfBirthOrShipBuildDate-DateDeNaissanceOuDateDeConstructionDuNavire>1961-03-14</DateOfBirthOrShipBuildDate-DateDeNaissanceOuDateDeConstructionDuNavire><Aliases-Alias>Victor Kornilov, Виктор Корнилов</Aliases-Alias><Schedule-Annexe>1, Part 1</Schedule-Annexe><Item-NumeroDarticle>9001</Item-NumeroDarticle><DateOfListing-DateDinscription>2022-03-15</DateOfListing-DateDinscription></record>
+<record><Country-Pays>Burma / Birmanie</Country-Pays><EntityOrShip-EntiteOuNavire>Northern Star Shipping Co Ltd</EntityOrShip-EntiteOuNavire><Schedule-Annexe>1, Part 2</Schedule-Annexe><Item-NumeroDarticle>77</Item-NumeroDarticle><DateOfListing-DateDinscription>2021-05-17</DateOfListing-DateDinscription></record>
+</data-set>

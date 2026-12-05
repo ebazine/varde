@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<export xmlns="http://eu.europa.ec/fpi/fsd/export" generationDate="2026-11-29T20:01:34.799+01:00" globalFileId="999">
+<sanctionEntity designationDetails="" unitedNationId="" euReferenceNumber="EU.9001.1" logicalId="90011">
+<remark>Fictional test record.</remark>
+<regulation regulationType="amendment" organisationType="council" publicationDate="2022-03-15" numberTitle="999/2022" programme="RUS" logicalId="1"/>
+<subjectType code="person" classificationCode="P"/>
+<nameAlias firstName="Viktor" middleName="Andreyevich" lastName="Kornilov" wholeName="Viktor Andreyevich KORNILOV" function="Board member" gender="M" title="" nameLanguage="" strong="true" regulationLanguage="en" logicalId="2"/>
+<nameAlias firstName="" middleName="" lastName="" wholeName="Виктор Андреевич Корнилов" function="" gender="M" title="" nameLanguage="RU" strong="true" regulationLanguage="en" logicalId="3"/>
+<nameAlias firstName="" middleName="" lastName="" wholeName="Victor Kornilow" function="" gender="M" title="" nameLanguage="" strong="false" regulationLanguage="en" logicalId="4"/>
+<citizenship region="" countryIso2Code="RU" countryDescription="RUSSIAN FEDERATION" regulationLanguage="en" logicalId="5"/>
+<birthdate circa="false" calendarType="GREGORIAN" city="Volgograd" zipCode="" birthdate="1961-03-14" dayOfMonth="14" monthOfYear="3" year="1961" region="" place="" countryIso2Code="RU" countryDescription="RUSSIAN FEDERATION" regulationLanguage="en" logicalId="6"/>
+<identification diplomatic="false" knownExpired="false" knownFalse="false" reportedLost="false" revokedByIssuer="false" issuedBy="" issuedDate="" validFrom="" validTo="" latinNumber="" nameOnDocument="" identificationTypeCode="passport" identificationTypeDescription="National passport" region="" number="7712345678" countryIso2Code="RU" countryDescription="RUSSIAN FEDERATION" regulationLanguage="en" logicalId="7"/>
+</sanctionEntity>
+<sanctionEntity designationDetails="" unitedNationId="" euReferenceNumber="EU.9002.2" logicalId="90022">
+<regulation regulationType="amendment" organisationType="council" publicationDate="2023-07-20" numberTitle="1000/2023" programme="COD" logicalId="8"/>
+<subjectType code="enterprise" classificationCode="E"/>
+<nameAlias firstName="" middleName="" lastName="" wholeName="Lakeview Minerals SARL" function="" gender="" title="" nameLanguage="" strong="true" regulationLanguage="en" logicalId="9"/>
+<nameAlias firstName="" middleName="" lastName="" wholeName="Lakeview Mining Company" function="" gender="" title="" nameLanguage="" strong="true" regulationLanguage="en" logicalId="10"/>
+<address city="Bukavu" street="Avenue du Lac 4" poBox="" zipCode="" region="South Kivu" place="" asAtListingTime="false" countryIso2Code="CD" countryDescription="CONGO, DEMOCRATIC REPUBLIC OF" regulationLanguage="en" logicalId="11"/>
+</sanctionEntity>
+</export>

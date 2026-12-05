@@ -1,0 +1,23 @@
+<?xml version="1.0" standalone="yes"?>
+<sdnList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/XML">
+  <publshInformation><Publish_Date>11/28/2026</Publish_Date><Record_Count>3</Record_Count></publshInformation>
+  <sdnEntry><uid>990001</uid><firstName>Viktor Andreyevich</firstName><lastName>KORNILOV</lastName><sdnType>Individual</sdnType>
+    <programList><program>RUSSIA-EO14024</program></programList>
+    <idList><id><uid>1</uid><idType>Passport</idType><idNumber>7712345678</idNumber><idCountry>Russia</idCountry></id><id><uid>2</uid><idType>Gender</idType><idNumber>Male</idNumber></id></idList>
+    <akaList><aka><uid>3</uid><type>a.k.a.</type><category>strong</category><lastName>KORNILOFF</lastName><firstName>Victor</firstName></aka></akaList>
+    <nationalityList><nationality><uid>4</uid><country>Russia</country><mainEntry>true</mainEntry></nationality></nationalityList>
+    <dateOfBirthList><dateOfBirthItem><uid>5</uid><dateOfBirth>14 Mar 1961</dateOfBirth><mainEntry>true</mainEntry></dateOfBirthItem></dateOfBirthList>
+    <placeOfBirthList><placeOfBirthItem><uid>6</uid><placeOfBirth>Volgograd, Russia</placeOfBirth><mainEntry>true</mainEntry></placeOfBirthItem></placeOfBirthList>
+  </sdnEntry>
+  <sdnEntry><uid>990002</uid><lastName>KIVU GOLD EXPORTERS LTD</lastName><sdnType>Entity</sdnType><remarks>Fictional. (Linked To: LAKEVIEW MINERALS SARL)</remarks>
+    <programList><program>DRCONGO</program></programList>
+    <idList><id><uid>7</uid><idType>Registration Number</idType><idNumber>CD/GOM/2019-4471</idNumber><idCountry>Congo, Democratic Republic of the</idCountry></id></idList>
+    <akaList><aka><uid>8</uid><type>a.k.a.</type><category>weak</category><lastName>KGE</lastName></aka></akaList>
+    <addressList><address><uid>9</uid><city>Goma</city><country>Congo, Democratic Republic of the</country></address></addressList>
+  </sdnEntry>
+  <sdnEntry><uid>990003</uid><lastName>OCEAN PEARL</lastName><sdnType>Vessel</sdnType>
+    <programList><program>IRAN</program></programList>
+    <idList><id><uid>10</uid><idType>Vessel Registration Identification</idType><idNumber>IMO 9123456</idNumber></id></idList>
+    <vesselInfo><callSign>9XYZ</callSign><vesselType>Crude Oil Tanker</vesselType><vesselFlag>Panama</vesselFlag></vesselInfo>
+  </sdnEntry>
+</sdnList>

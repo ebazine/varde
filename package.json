@@ -1,0 +1,106 @@
+{
+  "name": "varde",
+  "version": "1.5.0",
+  "description": "Varde – open screening and due diligence for civil society: sanctions and debarment screening, ownership checks and donor-ready records.",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "vite build && electron .",
+    "build:ui": "vite build",
+    "start": "electron .",
+    "test": "node --test --no-warnings test/*.test.js",
+    "dist:win": "vite build && electron-builder --win --x64",
+    "dist:win-crossbuild": "bash scripts/build-win-installer.sh",
+    "prep:demo": "node --no-warnings scripts/prep-demo-db.mjs ./demo-share"
+  },
+  "keywords": [],
+  "author": "Elies Bazine",
+  "license": "EUPL-1.2",
+  "devDependencies": {
+    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.0",
+    "@fontsource-variable/schibsted-grotesk": "^5.3.0",
+    "@fontsource/atkinson-hyperlegible-mono": "^5.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "cytoscape": "^3.35.0",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
+    "lucide-react": "^1.85.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "resedit": "^3.1.1",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "any-ascii": "^0.3.3",
+    "double-metaphone": "^2.0.1",
+    "exceljs": "^4.4.0",
+    "fast-xml-parser": "^5.12.1",
+    "i18n-iso-countries": "^7.14.0",
+    "pdfjs-dist": "6.5.438",
+    "xlsx": "0.18.5",
+    "jszip": "^3.10.1"
+  },
+  "productName": "Varde",
+  "type": "module",
+  "build": {
+    "appId": "org.varde.desktop",
+    "productName": "Varde",
+    "copyright": "Elies Bazine",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "electron/**/*",
+      "dist/renderer/**/*",
+      "build/icon.png",
+      "build/tray.png",
+      "build/icon.ico",
+      "package.json",
+      "!**/*.map",
+      "LICENSE",
+      "!node_modules/pdfjs-dist/build/**",
+      "!node_modules/pdfjs-dist/web/**",
+      "!node_modules/pdfjs-dist/types/**",
+      "!node_modules/pdfjs-dist/image_decoders/**",
+      "!node_modules/pdfjs-dist/legacy/web/**",
+      "!node_modules/pdfjs-dist/legacy/image_decoders/**",
+      "!node_modules/pdfjs-dist/legacy/build/*.min.mjs",
+      "!node_modules/pdfjs-dist/legacy/build/pdf.sandbox*",
+      "!node_modules/pdfjs-dist/**/*.d.*ts",
+      "!node_modules/xlsx/dist/xlsx.*",
+      "!node_modules/xlsx/types/**",
+      "!node_modules/xlsx/*.png",
+      "!node_modules/xlsx/xlsx.mjs",
+      "!node_modules/xlsx/xlsxworker.js",
+      "!node_modules/xlsx/bin/**"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Varde",
+      "artifactName": "Varde-Setup-${version}.exe"
+    },
+    "asar": false,
+    "electronLanguages": [
+      "en-US",
+      "en-GB",
+      "sv",
+      "fr"
+    ]
+  }
+}

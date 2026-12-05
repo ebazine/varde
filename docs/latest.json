@@ -1,0 +1,21 @@
+{
+  "app": "Varde",
+  "version": "1.5.0",
+  "released": "2026-12-05",
+  "schema": 4,
+  "notes": [
+    "Link consultants and staff to the companies they work for or through, and vendors to their owners and directors.",
+    "Companies are linked from spreadsheet columns, documents and pasted text too.",
+    "The relationship assessment flags anyone working through a listed company.",
+    "Export networks to Maltego, GraphML, GEXF, PG, Neo4j Cypher, Excel and CSV.",
+    "Every report states the matching method and settings used.",
+    "Varde now checks for, downloads and installs its own updates.",
+    "Upgrades the shared database (schema 4): update every computer at the same time."
+  ],
+  "notesUrl": "https://ebazine.github.io/varde/releases.html#v1.5.0",
+  "windows": {
+    "url": "https://github.com/ebazine/varde/releases/download/v1.5.0/Varde-Setup-1.5.0.exe",
+    "size": 123440101,
+    "sha256": "224d3cbaf819b781d25b8b860fda266360f1636f9f8f93ff93a5d8a87e6d54dd"
+  }
+}

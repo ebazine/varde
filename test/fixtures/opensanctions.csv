@@ -1,0 +1,3 @@
+id,schema,name,aliases,birth_date,countries,addresses,identifiers,sanctions,phones,emails,dataset,first_seen,last_seen,last_change
+NK-demo1,Person,"Amira Haddad Saleh","Amira H. Saleh;Amira Salih",1980-02-02,sy,,"SY1234567","Demo sanction",,,"Demo List A;Demo List B",2023-01-01T00:00:00,2026-11-01T00:00:00,2025-01-01T00:00:00
+NK-demo2,Company,"Atlas Petroleum Holding","Atlas Petrol",,ir;ae,"Tehran",,,,,"Demo List A",2022-01-01T00:00:00,2026-11-01T00:00:00,2024-01-01T00:00:00
