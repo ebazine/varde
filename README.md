@@ -15,7 +15,7 @@ Varde was called **Sanctions Screener** up to version 1.2.
 
 Elies Bazine and contributors · Version 1.5.0 · Licence: [EUPL-1.2](LICENSE)
 
-**Download, website and manual: <https://ebazine.github.io/varde/>** · [All versions](https://github.com/ebazine/varde/releases)
+**Download, website and manual: <https://ebazine.github.io/varde/>** · [Installer (Windows)](https://drive.google.com/file/d/1cPW7x3rDihkU3W4uO6xaiUJ6Ll368iL2/view?usp=drive_link) · [All versions](https://github.com/ebazine/varde/releases)
 
 ## What it does
 
